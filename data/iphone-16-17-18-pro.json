@@ -1,0 +1,514 @@
+{
+  "checked": "2026-12-19",
+  "notes": [
+    "Specs taken verbatim from Apple tech specs pages. Values not found on apple.com are omitted.",
+    "iPhone 16 Pro and 17 Pro are no longer sold new by Apple (not listed in apple.com/iphone navigation; their /specs URLs redirect to apple.com/iphone/). Their specs come from Apple Support tech specs pages.",
+    "Official color hex values are not published on apple.com; only finish names are recorded.",
+    "USD and EUR prices for iPhone 16 Pro and 17 Pro were supplied by the user (new, 256GB) without a source URL."
+  ],
+  "sources": {
+    "iphone-16-pro": "https://support.apple.com/en-us/121031",
+    "iphone-17-pro": "https://support.apple.com/en-us/125090",
+    "iphone-18-pro": "https://www.apple.com/iphone-18-pro/specs/"
+  },
+  "phones": [
+    {
+      "id": "iphone-16-pro",
+      "name": "iPhone 16 Pro",
+      "specs": {
+        "finishes": {
+          "value": [
+            "Black Titanium",
+            "White Titanium",
+            "Natural Titanium",
+            "Desert Titanium"
+          ],
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "design": {
+          "value": "Titanium design, Latest-generation Ceramic Shield front, Textured matte glass back",
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "capacities": {
+          "value": [
+            "128GB",
+            "256GB",
+            "512GB",
+            "1TB"
+          ],
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "height_mm": {
+          "value": 149.6,
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "width_mm": {
+          "value": 71.5,
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "depth_mm": {
+          "value": 8.25,
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "weight_g": {
+          "value": 199,
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "display_size_in": {
+          "value": 6.3,
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "display_brightness": {
+          "value": "1000 nits max brightness (typical); 1600 nits peak brightness (HDR); 2000 nits peak brightness (outdoor); 1 nit minimum brightness",
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "peak_outdoor_nits": {
+          "value": 2000,
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "refresh_rate_hz": {
+          "value": 120,
+          "note": "ProMotion technology with adaptive refresh rates up to 120Hz",
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "anti_reflective_coating": {
+          "value": false,
+          "note": "not listed on page",
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "chip": {
+          "value": "A18 Pro chip",
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "cpu": {
+          "value": "New 6-core CPU with 2 performance and 4 efficiency cores",
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "gpu": {
+          "value": "New 6-core GPU",
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "neural_engine": {
+          "value": "New 16-core Neural Engine",
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "main_camera": {
+          "value": "48MP Fusion: 24 mm, ƒ/1.78 aperture",
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "ultra_wide": {
+          "value": "48MP Ultra Wide: 13 mm, ƒ/2.2",
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "telephoto": {
+          "value": "12MP 5x Telephoto: 120 mm, ƒ/2.8, tetraprism design",
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "optical_zoom": {
+          "value": "5x optical zoom in, 2x optical zoom out; 10x optical zoom range",
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "digital_zoom": {
+          "value": "up to 25x",
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "front_camera": {
+          "value": "12MP TrueDepth camera, ƒ/1.9",
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "camera_control": {
+          "value": true,
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "video_playback_h": {
+          "value": 27,
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "video_playback_streamed_h": {
+          "value": 22,
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "audio_playback_h": {
+          "value": 85,
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "wired_fast_charge": {
+          "value": "Up to 50% charge in around 30 minutes with 20W adapter or higher",
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "magsafe": {
+          "value": "MagSafe wireless charging up to 25W with 30W adapter or higher",
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "qi2": {
+          "value": "Qi2 wireless charging up to 15W",
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "wifi": {
+          "value": "Wi-Fi 7 (802.11be) with 2x2 MIMO",
+          "source": "https://support.apple.com/en-us/121031"
+        },
+        "bluetooth": {
+          "value": "Bluetooth 5.3",
+          "source": "https://support.apple.com/en-us/121031"
+        }
+      },
+      "prices": {
+        "USD": {
+          "status": "user_supplied",
+          "price": 999.0,
+          "currency": "USD",
+          "storage": "256GB",
+          "condition": "new",
+          "checked": "2026-12-19",
+          "source": "Supplied by the user in chat; no URL provided",
+          "note": "Not independently verified."
+        },
+        "EUR": {
+          "status": "user_supplied",
+          "price": 1000.0,
+          "currency": "EUR",
+          "storage": "256GB",
+          "condition": "new",
+          "checked": "2026-12-19",
+          "source": "Supplied by the user in chat; no URL provided",
+          "note": "Not independently verified. User first sent 1050 EUR, then corrected it to 1000 EUR."
+        }
+      }
+    },
+    {
+      "id": "iphone-17-pro",
+      "name": "iPhone 17 Pro",
+      "specs": {
+        "finishes": {
+          "value": [
+            "Silver",
+            "Cosmic Orange",
+            "Deep Blue"
+          ],
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "design": {
+          "value": "Aluminum unibody design, Ceramic Shield 2 front, Ceramic Shield back",
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "capacities": {
+          "value": [
+            "256GB",
+            "512GB",
+            "1TB"
+          ],
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "height_mm": {
+          "value": 150.0,
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "width_mm": {
+          "value": 71.9,
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "depth_mm": {
+          "value": 8.75,
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "weight_g": {
+          "value": 206,
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "display_size_in": {
+          "value": 6.3,
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "display_brightness": {
+          "value": "1000 nits max brightness (typical); 1600 nits peak brightness (HDR); 3000 nits peak brightness (outdoor); 1 nit minimum brightness",
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "peak_outdoor_nits": {
+          "value": 3000,
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "refresh_rate_hz": {
+          "value": 120,
+          "note": "ProMotion technology with adaptive refresh rates up to 120Hz",
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "anti_reflective_coating": {
+          "value": true,
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "chip": {
+          "value": "A19 Pro chip",
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "cpu": {
+          "value": "6-core CPU with 2 performance and 4 efficiency cores",
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "gpu": {
+          "value": "6-core GPU with Neural Accelerators",
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "neural_engine": {
+          "value": "16-core Neural Engine",
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "main_camera": {
+          "value": "48MP Fusion Main: 24 mm, ƒ/1.78 aperture",
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "ultra_wide": {
+          "value": "48MP Fusion Ultra Wide: 13 mm, ƒ/2.2",
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "telephoto": {
+          "value": "48MP Fusion Telephoto: 100 mm (4x), ƒ/2.8, tetraprism design; also enables 12MP optical-quality 8x Telephoto: 200 mm",
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "optical_zoom": {
+          "value": "8x optical-quality zoom in, 2x optical zoom out; 16x optical-quality zoom range",
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "digital_zoom": {
+          "value": "up to 40x",
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "front_camera": {
+          "value": "18MP Center Stage camera, ƒ/1.9",
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "camera_control": {
+          "value": true,
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "video_playback_h": {
+          "value": 33,
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "video_playback_streamed_h": {
+          "value": 30,
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "wired_fast_charge": {
+          "value": "Up to 50% charge in 20 minutes with 40W adapter or higher",
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "magsafe": {
+          "value": "MagSafe wireless charging up to 25W",
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "qi2": {
+          "value": "Qi2 wireless charging up to 25W",
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "wifi": {
+          "value": "Apple N1 wireless networking chip; Wi-Fi 7 (802.11be) with 2x2 MIMO",
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "bluetooth": {
+          "value": "Bluetooth 6",
+          "source": "https://support.apple.com/en-us/125090"
+        },
+        "cooling": {
+          "value": "vapor chamber (mentioned in environmental section: '100% recycled copper in the vapor chamber enclosure')",
+          "source": "https://support.apple.com/en-us/125090"
+        }
+      },
+      "prices": {
+        "USD": {
+          "status": "user_supplied",
+          "price": 1099.0,
+          "currency": "USD",
+          "storage": "256GB",
+          "condition": "new",
+          "checked": "2026-12-19",
+          "source": "Supplied by the user in chat; no URL provided",
+          "note": "Not independently verified."
+        },
+        "EUR": {
+          "status": "user_supplied",
+          "price": 1200.0,
+          "currency": "EUR",
+          "storage": "256GB",
+          "condition": "new",
+          "checked": "2026-12-19",
+          "source": "Supplied by the user in chat; no URL provided",
+          "note": "Not independently verified."
+        }
+      }
+    },
+    {
+      "id": "iphone-18-pro",
+      "name": "iPhone 18 Pro",
+      "specs": {
+        "finishes": {
+          "value": [
+            "Black",
+            "Silver",
+            "Glacier",
+            "Burgundy"
+          ],
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "design": {
+          "value": "Aluminum unibody design, Ceramic Shield 2 front, Ceramic Shield back",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "capacities": {
+          "value": [
+            "256GB",
+            "512GB",
+            "1TB",
+            "2TB"
+          ],
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "height_mm": {
+          "value": 150.0,
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "width_mm": {
+          "value": 71.9,
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "depth_mm": {
+          "value": 8.75,
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "weight_g": {
+          "value": 211,
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "display_size_in": {
+          "value": 6.3,
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "display_brightness": {
+          "value": "1000 nits max brightness (typical); 1600 nits peak brightness (HDR); 3000 nits peak brightness (outdoor); 1 nit minimum brightness",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "peak_outdoor_nits": {
+          "value": 3000,
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "refresh_rate_hz": {
+          "value": 120,
+          "note": "ProMotion technology with adaptive refresh rates up to 120Hz",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "anti_reflective_coating": {
+          "value": true,
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "chip": {
+          "value": "A20 Pro chip",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "cpu": {
+          "value": "6-core CPU with 2 super cores and 4 efficiency cores",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "gpu": {
+          "value": "7-core GPU with Neural Accelerators",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "neural_engine": {
+          "value": "Dual 16-core Neural Engine",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "main_camera": {
+          "value": "48MP Fusion Main with variable aperture (ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0): 24 mm",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "ultra_wide": {
+          "value": "48MP Fusion Ultra Wide: 13 mm, ƒ/2.2",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "telephoto": {
+          "value": "48MP Fusion Telephoto: 100 mm (4x), ƒ/2.8, tetraprism design; also enables 12MP optical-quality 8x Telephoto: 200 mm",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "optical_zoom": {
+          "value": "8x optical-quality zoom in, 2x optical zoom out; 16x optical-quality zoom range",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "digital_zoom": {
+          "value": "up to 40x",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "front_camera": {
+          "value": "18MP Center Stage camera, ƒ/1.9",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "camera_control": {
+          "value": true,
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "typical_use_h": {
+          "value": 24,
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "video_playback_h": {
+          "value": 36,
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "video_playback_streamed_h": {
+          "value": 33,
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "wired_fast_charge": {
+          "value": "Up to 50% charge in around 15 minutes with 60W-capable adapter or higher",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "magsafe": {
+          "value": "MagSafe wireless charging up to 25W",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "qi2": {
+          "value": "Qi2 wireless charging up to 25W",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "wifi": {
+          "value": "Apple N1 wireless networking chip; Wi-Fi 7 (802.11be) with 2x2 MIMO",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "bluetooth": {
+          "value": "Bluetooth 6",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "modem": {
+          "value": "Apple C2 cellular modem",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "cooling": {
+          "value": "vapor chamber (mentioned in environmental section: 'battery enclosure and vapor chamber chassis')",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        }
+      },
+      "prices": {
+        "USD": {
+          "status": "found",
+          "price": 1199.0,
+          "currency": "USD",
+          "storage": "256GB",
+          "condition": "new",
+          "seller": "Apple",
+          "checked": "2026-12-19",
+          "source": "https://www.apple.com/shop/buy-iphone/iphone-18-pro"
+        },
+        "EUR": {
+          "status": "found",
+          "price": 1449.0,
+          "currency": "EUR",
+          "storage": "256GB",
+          "condition": "new",
+          "seller": "Apple",
+          "checked": "2026-12-19",
+          "source": "https://www.apple.com/de/shop/buy-iphone/iphone-18-pro",
+          "user_supplied_value": 1450.0,
+          "note": "User also supplied 1450 EUR; apple.com/de lists 1449.00 EUR for 256GB, which is used."
+        }
+      }
+    }
+  ]
+}
