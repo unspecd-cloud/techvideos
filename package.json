@@ -1,14 +1,15 @@
 {
   "name": "specdrop",
   "version": "1.0.0",
-  "description": "SpecDrop \u2013 faceless TikTok tech comparison videos (Remotion)",
+  "description": "SpecDrop – faceless TikTok tech comparison videos (Remotion)",
   "scripts": {
     "dev": "remotion studio",
     "studio": "remotion studio",
     "render": "remotion render Demo out/demo.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --image-format=png --color-space=bt709",
     "still": "remotion still Demo out/still.png",
     "typecheck": "tsc",
-    "render:iphone": "remotion render iphone-16-17-18-pro out/iphone-16-17-18-pro.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --image-format=png --color-space=bt709"
+    "render:iphone": "remotion render iphone-16-17-18-pro out/iphone-16-17-18-pro.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --image-format=png --color-space=bt709",
+    "render:s26": "remotion render s26ultra-vs-iphone18promax out/s26ultra-vs-iphone18promax.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p --image-format=png --color-space=bt709"
   },
   "dependencies": {
     "@react-three/fiber": "^9.8.2",

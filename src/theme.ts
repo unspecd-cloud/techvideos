@@ -5,8 +5,7 @@
  * that every video on the channel moves and looks exactly the same.
  * Components must import from this file instead of hard-coding values.
  */
-import { Easing } from "remotion";
-import { loadFont } from "@remotion/google-fonts/Inter";
+import { continueRender, delayRender, Easing, staticFile } from "remotion";
 
 /* ------------------------------------------------------------------ */
 /* Video format                                                        */
@@ -46,10 +45,30 @@ export const COLORS = {
 /* Typography (Inter: bold for numbers & headlines)                    */
 /* ------------------------------------------------------------------ */
 
-const inter = loadFont("normal", {
-  weights: ["500", "700", "800", "900"],
-  subsets: ["latin"],
-});
+/**
+ * Inter, self-hosted (public/fonts, the official Google Fonts variable file,
+ * weights 100–900). Renders no longer depend on reaching fonts.gstatic.com,
+ * which fails behind TLS-intercepting proxies and on offline render machines.
+ */
+const INTER_FAMILY = "Inter";
+if (typeof document !== "undefined" && typeof FontFace !== "undefined") {
+  const handle = delayRender("Loading Inter");
+  const face = new FontFace(INTER_FAMILY, `url(${staticFile("fonts/Inter-latin-var.woff2")}) format("woff2")`, {
+    weight: "100 900",
+    style: "normal",
+  });
+  face
+    .load()
+    .then((loaded) => {
+      (document.fonts as unknown as { add: (f: FontFace) => void }).add(loaded);
+      continueRender(handle);
+    })
+    .catch((err) => {
+      console.error("Inter failed to load", err);
+      continueRender(handle);
+    });
+}
+const inter = { fontFamily: INTER_FAMILY };
 
 export const FONT = {
   family: inter.fontFamily,
@@ -279,4 +298,19 @@ export const KEYNOTE = {
     tag: 22,
     hook: 92,
   },
+} as const;
+
+/**
+ * Symmetric two-column grid for two-device keynote videos. Uses the larger
+ * right safe inset on both sides, so both columns get exactly the same width
+ * and the same distance from the edge (equal treatment for both brands).
+ */
+export const GRID2 = {
+  left: SAFE.right,
+  right: VIDEO.width - SAFE.right,
+  width: VIDEO.width - SAFE.right * 2,
+  gutter: 40,
+  colWidth: (VIDEO.width - SAFE.right * 2 - 40) / 2,
+  /** Last pixel row text may use. */
+  bottom: VIDEO.height - SAFE.bottom,
 } as const;

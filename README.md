@@ -21,6 +21,7 @@ Every video is a Remotion *composition*, registered in `src/Root.tsx`:
 | --- | --- | --- |
 | `Demo` | Showcase of every component (fictional devices) | 27.5 s |
 | `iphone-16-17-18-pro` | iPhone 16 Pro vs 17 Pro vs 18 Pro comparison | 47 s |
+| `s26ultra-vs-iphone18promax` | Galaxy S26 Ultra vs iPhone 18 Pro Max (differences, no winner) | 49.4 s |
 | `PhoneLookDev` | Still image for tuning the 3D phone materials | still |
 
 **1. Install once** (Node 18+):
@@ -34,6 +35,7 @@ npm install
 ```bash
 npm run render          # Demo                → out/demo.mp4
 npm run render:iphone   # iphone-16-17-18-pro → out/iphone-16-17-18-pro.mp4
+npm run render:s26      # s26ultra-vs-iphone18promax → out/s26ultra-vs-iphone18promax.mp4
 ```
 
 Or render any composition by ID:
@@ -57,8 +59,11 @@ npx remotion still iphone-16-17-18-pro out/frame.png --frame=600
 - `--concurrency=3`: fewer parallel tabs. Use this if a render times out (each frame mounts a WebGL canvas).
 - `--props='{"showSafeZones":true}'`: overlay the TikTok UI zones.
 - `--browser-executable=/path/to/chrome`: use a specific Chrome/Chromium if Remotion can't download its own.
+- `--gl=swangle`: on a machine without a GPU (cloud server, CI), render WebGL in software. Slower, same picture.
 
-Rendered files go to `out/`, which is git-ignored.
+Rendered files go to `out/`, which is git-ignored. Finished videos meant for download are copied to `videos/` and committed.
+
+The Inter font is self-hosted in `public/fonts/` (official Google Fonts file), so renders work offline and behind proxies.
 
 ## Render settings (TikTok)
 
@@ -79,7 +84,7 @@ These are set in `remotion.config.ts` and repeated in the `render` script:
 ```
 src/
   theme.ts                 ← brand system: colours, Inter, easings, springs, timings, spacing, safe zones, 3D look
-  lib/motion.ts            ← springAt / easeBetween / drift helpers (no linear motion anywhere)
+  lib/motion.ts            ← springAt / easeBetween / drift helpers; progress / presence for keynote entrances and exits
   lib/demoData.ts          ← fictional devices + round data (edit this to make a new video)
   components/
     Background.tsx         ← #0A0A0A + animated gradient + floating particles
@@ -90,13 +95,19 @@ src/
     ScoreBoard.tsx         ← live score tally, pops when a point is awarded
     WinnerReveal.tsx       ← suspense → light burst → winner zoom
     SafeZoneGuide.tsx      ← debug overlay for the TikTok UI zones
+    SpecColumns.tsx        ← keynote: 2 or 3 columns of values; identical values turn grey ("· Same")
+    Tag.tsx                ← keynote: small outlined "ONLY" / "NEW" tag
+    RangeBar.tsx           ← keynote: thin bar or range bar (e.g. zoom range on a log scale)
+    PriceTable.tsx         ← keynote: storage options as rows, prices per device, ONLY highlight
+    Outro.tsx              ← keynote: question, then follow + source line
   transitions/
     index.tsx              ← whipPan / zoomBlur / slide presentations + bezierTiming
     MotionBlurWindows.tsx  ← @remotion/motion-blur, switched on only while things move fast
     DirectionalBlur.tsx    ← speed-based streak blur between motion-blur samples
   three/
-    PhoneModel.tsx         ← procedural phone (no logos, no images)
-    Studio.tsx             ← environment reflections, 3-point lights, shadow floor, FloatingDevice
+    PhoneModel.tsx         ← procedural phone (no logos, no images); with `blueprint` an exact model
+    BlueprintPhone.tsx     ← millimetre-accurate phone from a PhoneBlueprint (lens positions, stylus, front camera)
+    Studio.tsx             ← environment reflections, 3-point lights, shadow floor, FloatingDevice; ProductStudio (mirror-symmetric soft boxes)
     DeviceStage.tsx        ← transparent ThreeCanvas + slowly drifting camera
     DeviceModel.tsx        ← dispatcher: phone today; tablet and laptop to add
     geometry.ts / materials.ts / textures.ts / types.ts
@@ -114,6 +125,15 @@ src/
 | `frameMaterial` | `"titanium" \| "aluminum" \| "glass"` | PBR presets in `materials.ts` |
 | `cornerRadius` | 0–0.5 | fraction of the body width |
 | `screenGlow`, `wallpaper`, `highlight` | | screen emission, two wallpaper colours, highlight pulse |
+
+### Exact models: `blueprint`
+
+`<PhoneModel blueprint={...} color frameColor screenGlow stylusOut />` renders a specific phone from a
+`PhoneBlueprint` (`three/types.ts`): official height/width/thickness in mm, corner and edge radius,
+frame material, back finish (matte glass or anodized aluminum with glass window), camera layout
+(`plateau` or individual `rings`, optionally on an island) with every lens, flash and sensor measured in mm
+on the back, front camera (punch hole or island), optional stylus and the official finishes.
+See `src/videos/s26ultra-vs-iphone18promax/phones.ts` for two examples. Light it with `<ProductStudio />`.
 
 ### Adding tablets and laptops
 
@@ -143,3 +163,17 @@ Edit `src/lib/demoData.ts`: contenders (name and `PhoneConfig`) and rounds (cate
   - `index.tsx`: the composition.
 
 To change a timing, edit the beat lengths in `timeline.ts`; everything else follows.
+
+## Galaxy S26 Ultra vs iPhone 18 Pro Max
+
+- `data/s26ultra-vs-iphone18promax.json`: specs (samsung.com, apple.com), storage options, USD/EUR regular
+  prices with discounts noted separately, source URL and check date for every value. Two values were added
+  on request without an official source and are marked `user-provided`.
+- `src/videos/s26ultra-vs-iphone18promax/`
+  - `phones.ts`: the two blueprints (dimensions from the JSON, lens layouts, official colour names).
+  - `timeline.ts`: every beat in order; a beat's text is gone exactly when the next one enters.
+  - `Scene3D.tsx`: camera and phone keyframes (mm), one easing; the last 0.4 s replay the hook's start so the video loops.
+  - `colors.ts`, `content.ts`: finish cycle; on-screen values and prices formatted from the JSON.
+  - `index.tsx`: the composition (two-column `GRID2` layout, Samsung left, iPhone right).
+- Final file: `videos/s26ultra-vs-iphone18promax.mp4`.
+

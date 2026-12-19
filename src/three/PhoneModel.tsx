@@ -12,7 +12,8 @@ import {
   tintedTitaniumMaterial,
 } from "./materials";
 import { screenGlowTexture, wallpaperTexture } from "./textures";
-import type { CameraLayout, LensPosition, PhoneConfig } from "./types";
+import type { CameraLayout, LensPosition, PhoneBlueprint, PhoneConfig } from "./types";
+import { BlueprintPhone } from "./BlueprintPhone";
 import { COLORS } from "../theme";
 
 /** Base dimensions at size = 1 (world units). */
@@ -104,11 +105,52 @@ export type PhoneModelProps = PhoneConfig & {
 } & Omit<React.ComponentProps<"group">, "children">;
 
 /**
+ * Millimetre-accurate variant: pass a PhoneBlueprint (official dimensions,
+ * exact lens positions, stylus, front camera). Rendered in the same world
+ * units as every other device (UNITS_PER_MM), no screen halo, neutral wallpaper.
+ */
+export type BlueprintPhoneModelProps = {
+  blueprint: PhoneBlueprint;
+  /** Back / body colour. */
+  color: string;
+  frameColor?: string;
+  size?: number;
+  screenGlow?: number;
+  /** How far the stylus is pulled out, mm. */
+  stylusOut?: number;
+} & Omit<React.ComponentProps<"group">, "children">;
+
+/**
+ * <PhoneModel> renders either a parametric phone (PhoneConfig: colour, size,
+ * corner radius, frame material, camera layout…) or, with `blueprint`, an
+ * exact model of a specific phone.
+ */
+export const PhoneModel: React.FC<PhoneModelProps | BlueprintPhoneModelProps> = (props) => {
+  if ("blueprint" in props) {
+    const { blueprint, color, frameColor, size = 1, screenGlow, stylusOut, ...group } = props;
+    return (
+      <group {...group}>
+        <group scale={size * UNITS_PER_MM}>
+          <BlueprintPhone
+            spec={blueprint}
+            bodyColor={color}
+            frameColor={frameColor ?? color}
+            screenGlow={screenGlow}
+            stylusOut={stylusOut}
+          />
+        </group>
+      </group>
+    );
+  }
+  return <ParametricPhone {...props} />;
+};
+
+/**
  * Procedural smartphone without logos.
  * Rounded slab body, black front glass with a screen, and either a camera
  * island on a glass back or a full-width camera plateau (unibody).
  */
-export const PhoneModel: React.FC<PhoneModelProps> = ({
+const ParametricPhone: React.FC<PhoneModelProps> = ({
   color,
   size = 1,
   camera,

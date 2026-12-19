@@ -6,6 +6,7 @@ import { useCurrentFrame } from "remotion";
 import { AMBIENT, STUDIO } from "../theme";
 import { drift } from "../lib/motion";
 import { contactShadowTexture } from "./textures";
+import { UNITS_PER_MM as MM } from "./PhoneModel";
 
 /**
  * Procedural studio: environment reflections (no external HDR files),
@@ -139,6 +140,89 @@ export const FloatingDevice: React.FC<{
         {children}
       </group>
       <ContactShadow x={x} z={z} floorY={floorY} height={bottom - floorY} width={shadowWidth * scale} />
+    </>
+  );
+};
+
+/**
+ * A neutral product studio, identical for every device in the frame:
+ * - environment map built from large soft boxes (gives the long, soft
+ *   highlights on metal and glass that read as "real", not plastic)
+ * - one soft key light from the front-top, two symmetric rim lights
+ * Pair it with ContactShadow under each device.
+ * Light positions are in millimetres and converted with UNITS_PER_MM.
+ * The setup is mirror-symmetric, so both brands are lit exactly the same.
+ */
+export const ProductStudio: React.FC<{ exposure?: number; keyIntensity?: number }> = ({ exposure = 1, keyIntensity = 1 }) => {
+  const { gl, scene } = useThree();
+  // Built synchronously on first render so the very first frame is lit.
+  const envTex = useMemo(() => {
+    const pmrem = new THREE.PMREMGenerator(gl);
+    const env = new THREE.Scene();
+    env.background = new THREE.Color("#050505");
+    // Soft boxes with feathered edges: reflections fall off gently instead
+    // of ending in a hard line.
+    const c = document.createElement("canvas");
+    c.width = 256;
+    c.height = 256;
+    const g = c.getContext("2d")!;
+    const grad = g.createRadialGradient(128, 128, 20, 128, 128, 128);
+    grad.addColorStop(0, "#ffffff");
+    grad.addColorStop(0.55, "#bfbfbf");
+    grad.addColorStop(1, "#000000");
+    g.fillStyle = grad;
+    g.fillRect(0, 0, 256, 256);
+    const feather = new THREE.CanvasTexture(c);
+    const box = (w: number, h: number, pos: [number, number, number], rot: [number, number, number], intensity: number) => {
+      const m = new THREE.Mesh(
+        new THREE.PlaneGeometry(w, h),
+        new THREE.MeshBasicMaterial({
+          color: new THREE.Color(intensity, intensity, intensity),
+          map: feather,
+          side: THREE.DoubleSide,
+        })
+      );
+      m.position.set(...pos);
+      m.rotation.set(...rot);
+      env.add(m);
+    };
+    // Large overhead soft box.
+    box(16, 10, [0, 9, 0], [Math.PI / 2, 0, 0], 4.5);
+    // Two tall strip lights, mirror-symmetric (front-left and front-right).
+    box(4, 14, [-8, 1, 4], [0, Math.PI / 2.6, 0], 2.2);
+    box(4, 14, [8, 1, 4], [0, -Math.PI / 2.6, 0], 2.2);
+    // Same pair behind, so backs get the same treatment as fronts.
+    box(4, 14, [-8, 1, -4], [0, -Math.PI / 2.6, 0], 2.2);
+    box(4, 14, [8, 1, -4], [0, Math.PI / 2.6, 0], 2.2);
+    // Faint fills front and back so dark finishes keep their shape.
+    box(16, 8, [0, 2, 10], [0, Math.PI, 0], 1.1);
+    box(16, 8, [0, 2, -10], [0, 0, 0], 1.1);
+    const rt = pmrem.fromScene(env, 0.035);
+    pmrem.dispose();
+    return rt.texture;
+  }, [gl]);
+  scene.environment = envTex;
+  scene.environmentIntensity = 1.0;
+  gl.toneMapping = THREE.ACESFilmicToneMapping;
+  gl.outputColorSpace = THREE.SRGBColorSpace;
+
+  gl.toneMappingExposure = exposure;
+
+  return (
+    <>
+      <ambientLight intensity={0.12} />
+      <spotLight
+        position={[0, 520 * MM, 620 * MM]}
+        angle={0.32}
+        penumbra={1}
+        decay={0}
+        intensity={2.6 * keyIntensity}
+        color="#fffaf3"
+      />
+      <directionalLight position={[-400 * MM, 150 * MM, -380 * MM]} intensity={1.6} color="#e9f0ff" />
+      <directionalLight position={[400 * MM, 150 * MM, -380 * MM]} intensity={1.6} color="#e9f0ff" />
+      <directionalLight position={[-420 * MM, 160 * MM, 380 * MM]} intensity={1.0} color="#fff8f0" />
+      <directionalLight position={[420 * MM, 160 * MM, 380 * MM]} intensity={1.0} color="#fff8f0" />
     </>
   );
 };

@@ -1,0 +1,494 @@
+{
+  "checked_on": "2026-12-19",
+  "notes": [
+    "Samsung has no /us specs page (404). The specs page used is samsung.com/uk/.../specs/ (English). Chip name, frame material, peak brightness and wired charging are not on that specs page; they come from Samsung's own US product/compare pages and are marked with that URL.",
+    "Values not published on the official site are left out: iPhone battery capacity (mAh), iPhone wired charging wattage, Samsung IP rating (not on specs page).",
+    "Brightness and video playback hours are each maker's own figures under their own test conditions; they are not measured the same way.",
+    "Exceptions to the official-source rule, approved by the user on 2026-12-19: iPhone 18 Pro Max 12 GB RAM and Galaxy S26 Ultra 25 W wireless charging (source marked 'user-provided'). The iPhone EU physical SIM is on apple.com/de."
+  ],
+  "phones": {
+    "galaxy_s26_ultra": {
+      "name": "Samsung Galaxy S26 Ultra",
+      "design": {
+        "colors": {
+          "value": [
+            "Cobalt Violet",
+            "Sky Blue",
+            "Black",
+            "White",
+            "Silver Shadow (samsung.com exclusive)",
+            "Pink Gold (samsung.com exclusive)"
+          ],
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        },
+        "dimensions_mm": {
+          "value": {
+            "height": 163.6,
+            "width": 78.1,
+            "depth": 7.9
+          },
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        },
+        "weight_g": {
+          "value": 214,
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        },
+        "frame": {
+          "value": "Armor Aluminum",
+          "source": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/"
+        },
+        "glass": {
+          "value": "Corning Gorilla Armor 2 (front), Gorilla Glass Victus 2 (back)",
+          "source": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/"
+        },
+        "s_pen": {
+          "value": true,
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        }
+      },
+      "display": {
+        "size": {
+          "value": "6.9\" full rectangle (174.9 mm) / 6.7\" rounded corners",
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        },
+        "technology": {
+          "value": "Dynamic AMOLED 2X",
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        },
+        "resolution": {
+          "value": "3120 x 1440 (Quad HD+)",
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        },
+        "max_refresh_hz": {
+          "value": 120,
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        },
+        "peak_brightness_nits": {
+          "value": 2600,
+          "source": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/compare/"
+        },
+        "privacy_display": {
+          "value": true,
+          "source": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/"
+        }
+      },
+      "performance": {
+        "chip": {
+          "value": "Snapdragon 8 Elite Gen 5 for Galaxy",
+          "source": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/compare/"
+        },
+        "cpu": {
+          "value": "Octa-core, 4.74 GHz + 3.6 GHz",
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        }
+      },
+      "camera": {
+        "rear": {
+          "value": "200 MP Wide F1.4 + 50 MP Ultra Wide F1.9 + 50 MP Telephoto 5x F2.9 + 10 MP Telephoto 3x F2.4",
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        },
+        "main_sensor": {
+          "value": "200 MP, F1.4",
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        },
+        "zoom": {
+          "value": "Optical 3x and 5x; optical quality 2x and 10x; digital up to 100x",
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        },
+        "front": {
+          "value": "12 MP, F2.2",
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        },
+        "max_video": {
+          "value": "8K (7680 x 4320) at 30 fps",
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        }
+      },
+      "battery": {
+        "capacity_mah": {
+          "value": 5000,
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        },
+        "video_playback_h": {
+          "value": 31,
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        },
+        "wired_charging": {
+          "value": "60 W (Super Fast Charging 3.0), up to 75% in around 30 min",
+          "source": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/"
+        },
+        "wireless_charging": {
+          "value": "25 W",
+          "source": "user-provided (2026-12-19), not published on the official site"
+        }
+      },
+      "connectivity": {
+        "sim": {
+          "value": "Nano-SIM + eSIM / Dual eSIM",
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        },
+        "usb": {
+          "value": "USB Type-C, USB 3.2 Gen 1",
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        },
+        "wifi": {
+          "value": "Wi-Fi 7 (802.11be)",
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        },
+        "bluetooth": {
+          "value": "6.0",
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        },
+        "uwb": {
+          "value": true,
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+        }
+      },
+      "software_support": {
+        "value": "Security updates until 28 February 2033",
+        "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/"
+      },
+      "storage_options": [
+        {
+          "storage": "256 GB",
+          "ram": "12 GB",
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/",
+          "prices": [
+            {
+              "currency": "USD",
+              "regular_price": 1399.99,
+              "source": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/",
+              "checked_on": "2026-12-19",
+              "variant": "Unlocked",
+              "temporary_discount": {
+                "price": 1049.99,
+                "note": "Holiday offer shown as 'was $1399.99'"
+              }
+            },
+            {
+              "currency": "EUR",
+              "regular_price": 1549.0,
+              "source": "https://www.samsung.com/de/smartphones/galaxy-s26-ultra/buy/",
+              "checked_on": "2026-12-19",
+              "temporary_discount": null,
+              "other_offers": "Trade-in up to 830 EUR; 50 EUR off with Wero code"
+            }
+          ]
+        },
+        {
+          "storage": "512 GB",
+          "ram": "12 GB",
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/",
+          "prices": [
+            {
+              "currency": "USD",
+              "regular_price": 1599.99,
+              "source": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/",
+              "checked_on": "2026-12-19",
+              "variant": "Unlocked",
+              "temporary_discount": {
+                "price": 1199.99,
+                "note": "Holiday offer, 'was $1599.99'"
+              }
+            },
+            {
+              "currency": "EUR",
+              "regular_price": 1749.0,
+              "source": "https://www.samsung.com/de/smartphones/galaxy-s26-ultra/buy/",
+              "checked_on": "2026-12-19",
+              "temporary_discount": null
+            }
+          ]
+        },
+        {
+          "storage": "1 TB",
+          "ram": "16 GB",
+          "source": "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/specs/",
+          "prices": [
+            {
+              "currency": "USD",
+              "regular_price": 1999.99,
+              "source": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/",
+              "checked_on": "2026-12-19",
+              "variant": "Unlocked",
+              "temporary_discount": {
+                "price": 1599.99,
+                "note": "Holiday offer, 'was $1999.99', save $400"
+              }
+            },
+            {
+              "currency": "EUR",
+              "regular_price": 2149.0,
+              "source": "https://www.samsung.com/de/smartphones/galaxy-s26-ultra/buy/",
+              "checked_on": "2026-12-19",
+              "temporary_discount": null
+            }
+          ]
+        }
+      ],
+      "price_notes": [
+        "The samsung.com/us product page header says 'From $1,299.99 before trade-in', which matches neither the 256 GB regular price ($1,399.99) nor the sale price ($1,049.99) on the buy page. The buy page values are used."
+      ]
+    },
+    "iphone_18_pro_max": {
+      "name": "Apple iPhone 18 Pro Max",
+      "design": {
+        "colors": {
+          "value": [
+            "Black",
+            "Silver",
+            "Glacier",
+            "Burgundy"
+          ],
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "dimensions_mm": {
+          "value": {
+            "height": 163.4,
+            "width": 78.0,
+            "depth": 8.75
+          },
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "weight_g": {
+          "value": 249,
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "frame": {
+          "value": "Aluminum unibody design",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "glass": {
+          "value": "Ceramic Shield 2 (front), Ceramic Shield (back)",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "water_resistance": {
+          "value": "IP68 (6 m up to 30 min)",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        }
+      },
+      "display": {
+        "size": {
+          "value": "6.9\" (6.86\" as a standard rectangle)",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "technology": {
+          "value": "Super Retina XDR OLED, ProMotion",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "resolution": {
+          "value": "2868 x 1320 at 460 ppi",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "max_refresh_hz": {
+          "value": 120,
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "brightness_nits": {
+          "value": {
+            "typical_max": 1000,
+            "hdr_peak": 1600,
+            "outdoor_peak": 3000,
+            "minimum": 1
+          },
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        }
+      },
+      "performance": {
+        "chip": {
+          "value": "A20 Pro",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "cpu": {
+          "value": "6-core (2 super cores, 4 efficiency cores)",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "gpu": {
+          "value": "7-core with Neural Accelerators",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "ram": {
+          "value": "12 GB",
+          "source": "user-provided (2026-12-19), not published on the official site"
+        }
+      },
+      "camera": {
+        "rear": {
+          "value": "48 MP Fusion Main 24 mm (variable aperture f/1.48-f/4.0) + 48 MP Ultra Wide 13 mm + 48 MP Telephoto 100 mm (4x)",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "main_sensor": {
+          "value": "48 MP, variable aperture f/1.48, f/1.8, f/2.8, f/4.0",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "zoom": {
+          "value": "Optical-quality 2x, 4x, 8x; 16x optical-quality zoom range; digital up to 40x",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "front": {
+          "value": "18 MP Center Stage, f/1.9",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "max_video": {
+          "value": "4K Dolby Vision up to 120 fps; ProRes RAW",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        }
+      },
+      "battery": {
+        "video_playback_h": {
+          "value": 45,
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "video_playback_streamed_h": {
+          "value": 40,
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "wired_charging": {
+          "value": "Up to 50% in around 15 min with a 60W-capable adapter (phone wattage not stated)",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "wireless_charging": {
+          "value": "MagSafe up to 25 W, Qi2 up to 25 W",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        }
+      },
+      "connectivity": {
+        "sim": {
+          "value": "Dual eSIM only, no physical SIM (US model)",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "usb": {
+          "value": "USB-C, USB 3 up to 10 Gb/s",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "wireless_chip": {
+          "value": "Apple N1, Bluetooth 6, Thread",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "modem": {
+          "value": "Apple C2",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "uwb": {
+          "value": "Second-generation Ultra Wideband",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "sim_eu": {
+          "value": "Dual SIM (Nano-SIM and eSIM), Dual eSIM support (German model)",
+          "source": "https://www.apple.com/de/iphone-18-pro/specs/"
+        }
+      },
+      "extras": {
+        "satellite": {
+          "value": "Emergency SOS, Messages, Find My, Roadside Assistance via satellite",
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "camera_control": {
+          "value": true,
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "action_button": {
+          "value": true,
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        },
+        "lidar": {
+          "value": true,
+          "source": "https://www.apple.com/iphone-18-pro/specs/"
+        }
+      },
+      "storage_options": [
+        {
+          "storage": "256 GB",
+          "source": "https://www.apple.com/iphone-18-pro/specs/",
+          "prices": [
+            {
+              "currency": "USD",
+              "regular_price": 1299,
+              "source": "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+              "checked_on": "2026-12-19",
+              "temporary_discount": null
+            },
+            {
+              "currency": "EUR",
+              "regular_price": 1599,
+              "source": "https://www.apple.com/de/shop/buy-iphone/iphone-18-pro",
+              "checked_on": "2026-12-19",
+              "temporary_discount": null
+            }
+          ],
+          "ram": "12 GB",
+          "ram_source": "user-provided (2026-12-19), not published on the official site"
+        },
+        {
+          "storage": "512 GB",
+          "source": "https://www.apple.com/iphone-18-pro/specs/",
+          "prices": [
+            {
+              "currency": "USD",
+              "regular_price": 1499,
+              "source": "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+              "checked_on": "2026-12-19",
+              "temporary_discount": null
+            },
+            {
+              "currency": "EUR",
+              "regular_price": 1849,
+              "source": "https://www.apple.com/de/shop/buy-iphone/iphone-18-pro",
+              "checked_on": "2026-12-19",
+              "temporary_discount": null
+            }
+          ],
+          "ram": "12 GB",
+          "ram_source": "user-provided (2026-12-19), not published on the official site"
+        },
+        {
+          "storage": "1 TB",
+          "source": "https://www.apple.com/iphone-18-pro/specs/",
+          "prices": [
+            {
+              "currency": "USD",
+              "regular_price": 1899,
+              "source": "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+              "checked_on": "2026-12-19",
+              "temporary_discount": null
+            },
+            {
+              "currency": "EUR",
+              "regular_price": 2349,
+              "source": "https://www.apple.com/de/shop/buy-iphone/iphone-18-pro",
+              "checked_on": "2026-12-19",
+              "temporary_discount": null
+            }
+          ],
+          "ram": "12 GB",
+          "ram_source": "user-provided (2026-12-19), not published on the official site"
+        },
+        {
+          "storage": "2 TB",
+          "source": "https://www.apple.com/iphone-18-pro/specs/",
+          "prices": [
+            {
+              "currency": "USD",
+              "regular_price": 2499,
+              "source": "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+              "checked_on": "2026-12-19",
+              "temporary_discount": null
+            },
+            {
+              "currency": "EUR",
+              "regular_price": 3099,
+              "source": "https://www.apple.com/de/shop/buy-iphone/iphone-18-pro",
+              "checked_on": "2026-12-19",
+              "temporary_discount": null
+            }
+          ],
+          "ram": "12 GB",
+          "ram_source": "user-provided (2026-12-19), not published on the official site"
+        }
+      ],
+      "price_notes": [
+        "apple.com/us shows carrier deals (Verizon/AT&T/T-Mobile credits, 'save up to $1571.36'); these are carrier promotions, not a discount on Apple's price, and are not used."
+      ]
+    }
+  }
+}

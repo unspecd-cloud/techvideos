@@ -81,3 +81,78 @@ export type DeviceConfig =
   | ({ kind: "phone" } & PhoneConfig)
   | ({ kind: "tablet" } & TabletConfig)
   | ({ kind: "laptop" } & LaptopConfig);
+
+/* ------------------------------------------------------------------ */
+/* Blueprints: millimetre-accurate device descriptions                 */
+/* ------------------------------------------------------------------ */
+/**
+ * A PhoneBlueprint describes a real phone from its official dimensions:
+ * outline, edge rounding, every lens / flash / sensor position measured on the
+ * back in mm, stylus silo, front camera. PhoneModel renders it when the
+ * `blueprint` prop is given (see BlueprintPhone.tsx). All lengths in mm.
+ * Tablet and laptop blueprints can follow the same pattern.
+ */
+export type BlueprintDimensions = {
+  height: number;
+  width: number;
+  /** Body thickness without camera bump. */
+  thickness: number;
+};
+
+export type BlueprintFinish = {
+  /** Official color name, shown on screen. */
+  name: string;
+  /** Back / body color. */
+  body: string;
+  /** Frame color (defaults to body). */
+  frame?: string;
+};
+
+export type BlueprintBase = {
+  dimensions: BlueprintDimensions;
+  /** Corner radius of the outline seen from the front. */
+  cornerRadius: number;
+  /** Radius of the edge where frame meets front/back (flat sides = small). */
+  edgeRadius: number;
+  frameMaterial: "aluminum" | "titanium" | "steel";
+  /** Metal sheen of the frame: 0 = satin, 1 = polished. */
+  framePolish: number;
+};
+
+export type BlueprintLens = {
+  /** Position measured on the BACK as you look at it: from the left edge and from the top edge. */
+  x: number;
+  y: number;
+  /** Outer diameter of the ring. */
+  diameter: number;
+  kind: "lens" | "flash" | "sensor" | "mic";
+  /** How far the ring stands proud of the surface it sits on. */
+  protrusion?: number;
+};
+
+export type BlueprintCamera =
+  | {
+      /** Full-width raised plateau carrying the lenses (one-piece with the body). */
+      style: "plateau";
+      plateau: { top: number; height: number; inset: number; raise: number; bottomRadius: number };
+      lenses: BlueprintLens[];
+    }
+  | {
+      /** Individual rings, optionally some of them grouped on a slim island. */
+      style: "rings";
+      island?: { x: number; y: number; width: number; height: number; raise: number };
+      lenses: BlueprintLens[];
+    };
+
+export type PhoneBlueprint = BlueprintBase & {
+  kind: "phone";
+  back: "matte-glass" | "anodized-aluminum";
+  /** Optional glass window on an aluminum back (e.g. for wireless charging). */
+  backWindow?: { top: number; inset: number; bottom: number; radius: number };
+  camera: BlueprintCamera;
+  /** Front: display border and the cutout for the front camera. */
+  bezel: number;
+  frontCamera: { style: "punch-hole"; diameter: number; y: number } | { style: "island"; width: number; height: number; y: number };
+  stylus?: { diameter: number; length: number; xFromLeftFront: number };
+  finishes: BlueprintFinish[];
+};
