@@ -172,3 +172,51 @@ export const lensRingGeometry = (outer: number, inner: number, height: number) =
   g.computeVertexNormals();
   return g;
 };
+
+/**
+ * Lens ring with rounded lips (arc profile) so highlights roll smoothly over
+ * the edge instead of breaking on hard lathe corners. Points along -Z.
+ */
+export const roundedLensRingGeometry = (outer: number, inner: number, height: number) => {
+  const ro = outer / 2;
+  const ri = inner / 2;
+  const lip = Math.min(0.55, height * 0.42, (ro - ri) * 0.45);
+  const pts: THREE.Vector2[] = [];
+  const arc = (cx: number, cy: number, r: number, a0: number, a1: number, n = 10) => {
+    for (let i = 0; i <= n; i++) {
+      const a = a0 + ((a1 - a0) * i) / n;
+      pts.push(new THREE.Vector2(cx + r * Math.cos(a), cy + r * Math.sin(a)));
+    }
+  };
+  pts.push(new THREE.Vector2(ri, -0.05));
+  pts.push(new THREE.Vector2(ro - 0.15, -0.05));
+  pts.push(new THREE.Vector2(ro, 0.12));
+  // outer lip: from the side wall round over to the top face
+  arc(ro - lip, height - lip, lip, 0, Math.PI / 2);
+  // inner lip: from the top face down into the bore
+  arc(ri + lip * 0.6, height - lip * 0.6, lip * 0.6, Math.PI / 2, Math.PI);
+  pts.push(new THREE.Vector2(ri, 0));
+  const g = new THREE.LatheGeometry(pts, 96);
+  g.rotateX(-Math.PI / 2);
+  g.computeVertexNormals();
+  return g;
+};
+
+/** Rounded side button, lying along Y, sticking out along +X by `out`. */
+export const sideButtonGeometry = (length: number, depth: number, out: number) => {
+  const r = Math.min(depth / 2 - 0.01, 1.2);
+  const s = cornerRectShape(depth - 0.3, length - 0.3, r);
+  const bevel = 0.15;
+  const g = new THREE.ExtrudeGeometry(s, {
+    depth: Math.max(out - 2 * bevel, 0.05),
+    bevelEnabled: true,
+    bevelThickness: bevel,
+    bevelSize: bevel,
+    bevelSegments: 4,
+    curveSegments: 16,
+  });
+  // shape in XY (x = depth across the side, y = length), extruded along Z → turn so it extrudes along +X
+  g.rotateY(Math.PI / 2);
+  g.computeVertexNormals();
+  return g;
+};

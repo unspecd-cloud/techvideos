@@ -21,8 +21,9 @@ Every video is a Remotion *composition*, registered in `src/Root.tsx`:
 | --- | --- | --- |
 | `Demo` | Showcase of every component (fictional devices) | 27.5 s |
 | `iphone-16-17-18-pro` | iPhone 16 Pro vs 17 Pro vs 18 Pro comparison | 47 s |
-| `s26ultra-vs-iphone18promax` | Galaxy S26 Ultra vs iPhone 18 Pro Max (differences, no winner) | 49.4 s |
+| `s26ultra-vs-iphone18promax` | Galaxy S26 Ultra vs iPhone 18 Pro Max (differences, no winner) | 49.8 s |
 | `PhoneLookDev` | Still image for tuning the 3D phone materials | still |
+| `ModelLab` | Still: one blueprint phone from a reference-photo angle (props `phone`, `view`, `light`) | still |
 
 **1. Install once** (Node 18+):
 
@@ -106,7 +107,9 @@ src/
     DirectionalBlur.tsx    ← speed-based streak blur between motion-blur samples
   three/
     PhoneModel.tsx         ← procedural phone (no logos, no images); with `blueprint` an exact model
-    BlueprintPhone.tsx     ← millimetre-accurate phone from a PhoneBlueprint (lens positions, stylus, front camera)
+    BlueprintPhone.tsx     ← millimetre-accurate phone from a PhoneBlueprint (lenses, buttons, stylus, cable, display stack)
+    screen.ts              ← screen content system: wallpaper images, per-frame canvas textures
+    ScreenSpill.tsx        ← light a bright screen throws onto the floor in front of it
     Studio.tsx             ← environment reflections, 3-point lights, shadow floor, FloatingDevice; ProductStudio (mirror-symmetric soft boxes)
     DeviceStage.tsx        ← transparent ThreeCanvas + slowly drifting camera
     DeviceModel.tsx        ← dispatcher: phone today; tablet and laptop to add
@@ -175,5 +178,21 @@ To change a timing, edit the beat lengths in `timeline.ts`; everything else foll
   - `Scene3D.tsx`: camera and phone keyframes (mm), one easing; the last 0.4 s replay the hook's start so the video loops.
   - `colors.ts`, `content.ts`: finish cycle; on-screen values and prices formatted from the JSON.
   - `index.tsx`: the composition (two-column `GRID2` layout, Samsung left, iPhone right).
+  - `screens.ts`: everything the screens do over time (brightness ramp, charging, cable). The 3D screens and
+    the `<CountUp>` numbers read the same curves, so they are always in sync.
+  - `ModelLab.tsx`: comparison stills against the reference photos.
+- `references/`: the reference photos the models were built from (modelling only, never used as textures),
+  and `references/comparison/` with reference-vs-render sheets.
+- `public/wallpapers/`: the official default wallpapers shown on the screens.
 - Final file: `videos/s26ultra-vs-iphone18promax.mp4`.
+
+### Screens
+
+A blueprint phone takes `screen={{ texture, level }}`. `texture` is any `THREE.Texture` (use
+`useScreenSurface()` from `src/three/screen.ts` for a canvas you redraw every frame), `level` is the
+brightness (0 = off, ~0.9 = normal, up to ~2.5 = peak). The display is layered as content → camera cutouts
+(punch-hole / Dynamic Island, always black) → a clear glass layer that only adds reflections.
+
+Comparison stills: `npx remotion still ModelLab out/lab.png --props='{"phone":"iphone","view":"closeup","light":true}' --gl=swangle`
+(views: `back`, `front`, `side`, `closeup`, `pen`).
 

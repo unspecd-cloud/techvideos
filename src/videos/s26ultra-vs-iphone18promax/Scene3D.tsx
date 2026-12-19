@@ -10,6 +10,11 @@ import { VIDEO } from "../../theme";
 import { b, durationInFrames } from "./timeline";
 import { iphone18ProMax, s26Ultra } from "./phones";
 import { phoneColors } from "./colors";
+import { cableAt, drawScreen, screenLevel } from "./screens";
+import { screenSize } from "../../three/BlueprintPhone";
+import { averageColor, useScreenImage, useScreenSurface } from "../../three/screen";
+import { ScreenSpill } from "../../three/ScreenSpill";
+import { staticFile } from "remotion";
 
 type V = number[];
 type Key = [frame: number, value: V];
@@ -102,7 +107,9 @@ const phoneKeys: Key[] = [
   [b("camera.key").end - 36, [-41, 0, 0, 5 * PI, 41, 0, 0, -3 * PI]],
   // Battery: fronts, slight inward angle.
   [b("battery.playback").start + 60, [-SX, 0, 0, 6 * PI - 0.18, SX, 0, 0, -4 * PI + 0.18]],
-  [b("battery.wireless").end - 32, [-SX, 0, 0, 6 * PI - 0.18, SX, 0, 0, -4 * PI + 0.18]],
+  // Charging: square to the camera, lifted so the cable has room below.
+  [b("battery.charging").start + 40, [-SX, 38, 0, 6 * PI, SX, 38, 0, -4 * PI]],
+  [b("battery.charging").end - 16, [-SX, 38, 0, 6 * PI, SX, 38, 0, -4 * PI]],
   // Extras: backs, lifted so the S Pen has room to slide out.
   [b("extras.pen").start + 50, [-SX, 38, 0, 7 * PI, SX, 38, 0, -5 * PI]],
   [b("extras.sim").end - 14, [-SX, 38, 0, 7 * PI, SX, 38, 0, -5 * PI]],
@@ -140,9 +147,20 @@ export const Scene3D: React.FC = () => {
   const p = track(f, phoneKeys);
   const c = phoneColors(frame);
 
-  // Display brightness: both screens brighten equally during the brightness beat.
-  const br = b("display.brightness");
-  const glow = 1 + 1.6 * (progress(frame, br.start + 10, 40) - progress(frame, br.end - 30, 30));
+  // Screens: official wallpapers, brightness and charging UI (see screens.ts).
+  const sSize = screenSize(s26Ultra);
+  const iSize = screenSize(iphone18ProMax);
+  const sSurf = useScreenSurface(sSize.width, sSize.height);
+  const iSurf = useScreenSurface(iSize.width, iSize.height);
+  const sWall = useScreenImage(staticFile("wallpapers/s26-ultra.jpg"));
+  const iWall = useScreenImage(staticFile("wallpapers/iphone-18-pro-max.jpg"));
+  const sTint = React.useMemo(() => averageColor(sWall), [sWall]);
+  const iTint = React.useMemo(() => averageColor(iWall), [iWall]);
+  drawScreen(sSurf, sWall, frame, "s");
+  drawScreen(iSurf, iWall, frame, "i");
+  const sLevel = screenLevel(frame, "s");
+  const iLevel = screenLevel(frame, "i");
+  const cable = cableAt(frame);
 
   // S Pen slides out during its beat and back in before the beat ends.
   const pen = b("extras.pen");
@@ -160,7 +178,8 @@ export const Scene3D: React.FC = () => {
         blueprint={s26Ultra}
         color={c.s.body}
         frameColor={c.s.frame}
-        screenGlow={glow}
+        screen={{ texture: sSurf.texture, level: sLevel }}
+        cable={cable}
         stylusOut={stylusOut}
         position={[p[0] * MM, p[1] * MM, p[2] * MM]}
         rotation={[0, p[3], 0]}
@@ -169,10 +188,13 @@ export const Scene3D: React.FC = () => {
         blueprint={iphone18ProMax}
         color={c.i.body}
         frameColor={c.i.frame}
-        screenGlow={glow}
+        screen={{ texture: iSurf.texture, level: iLevel }}
+        cable={cable}
         position={[p[4] * MM, (p[5] + floorY + iH / 2) * MM, p[6] * MM]}
         rotation={[0, p[7], 0]}
       />
+      <ScreenSpill x={p[0] * MM} z={p[2] * MM} floorY={floorY * MM} rotationY={p[3]} level={sLevel} liftMm={p[1]} color={sTint} width={150 * MM} depth={110 * MM} />
+      <ScreenSpill x={p[4] * MM} z={p[6] * MM} floorY={floorY * MM} rotationY={p[7]} level={iLevel} liftMm={p[5]} color={iTint} width={150 * MM} depth={110 * MM} />
       <ContactShadow x={p[0] * MM} z={p[2] * MM} floorY={floorY * MM} height={Math.abs(p[1]) * MM} width={112 * MM} />
       <ContactShadow x={p[4] * MM} z={p[6] * MM} floorY={floorY * MM} height={Math.abs(p[5]) * MM} width={112 * MM} />
     </ThreeCanvas>

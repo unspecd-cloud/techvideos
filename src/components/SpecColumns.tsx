@@ -29,7 +29,7 @@ export const SpecColumns: React.FC<{
   inAt: number;
   out: number;
   y: number;
-  label?: string;
+  label?: React.ReactNode;
   cells: SpecCell[];
   /** true = all values identical → grey. */
   same?: boolean;

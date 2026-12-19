@@ -13,7 +13,7 @@ import {
 } from "./materials";
 import { screenGlowTexture, wallpaperTexture } from "./textures";
 import type { CameraLayout, LensPosition, PhoneBlueprint, PhoneConfig } from "./types";
-import { BlueprintPhone } from "./BlueprintPhone";
+import { BlueprintPhone, type PhoneScreen } from "./BlueprintPhone";
 import { COLORS } from "../theme";
 
 /** Base dimensions at size = 1 (world units). */
@@ -118,6 +118,10 @@ export type BlueprintPhoneModelProps = {
   screenGlow?: number;
   /** How far the stylus is pulled out, mm. */
   stylusOut?: number;
+  /** Screen content + brightness (see three/screen.ts). */
+  screen?: PhoneScreen;
+  /** USB-C cable: 0 = away, 1 = plugged in. */
+  cable?: number;
 } & Omit<React.ComponentProps<"group">, "children">;
 
 /**
@@ -127,7 +131,7 @@ export type BlueprintPhoneModelProps = {
  */
 export const PhoneModel: React.FC<PhoneModelProps | BlueprintPhoneModelProps> = (props) => {
   if ("blueprint" in props) {
-    const { blueprint, color, frameColor, size = 1, screenGlow, stylusOut, ...group } = props;
+    const { blueprint, color, frameColor, size = 1, screenGlow, stylusOut, screen, cable, ...group } = props;
     return (
       <group {...group}>
         <group scale={size * UNITS_PER_MM}>
@@ -137,6 +141,8 @@ export const PhoneModel: React.FC<PhoneModelProps | BlueprintPhoneModelProps> = 
             frameColor={frameColor ?? color}
             screenGlow={screenGlow}
             stylusOut={stylusOut}
+            screen={screen}
+            cable={cable}
           />
         </group>
       </group>

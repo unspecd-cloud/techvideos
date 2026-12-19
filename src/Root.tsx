@@ -3,6 +3,7 @@ import { Composition, Still } from "remotion";
 import { VIDEO } from "./theme";
 import { DEMO_DURATION, Demo, type DemoProps } from "./Demo";
 import { PhoneShowcase } from "./scenes/PhoneShowcase";
+import { ModelLab, type ModelLabProps } from "./videos/s26ultra-vs-iphone18promax/ModelLab";
 import { IPHONE_DURATION, IphoneComparison, type IphoneComparisonProps } from "./videos/iphone-16-17-18-pro";
 import {
   S26_VS_IPHONE18_DURATION,
@@ -41,5 +42,12 @@ export const RemotionRoot: React.FC = () => (
     />
     {/* Look-dev still for tweaking the 3D phone */}
     <Still id="PhoneLookDev" component={PhoneShowcase} width={VIDEO.width} height={VIDEO.height} />
+    <Still
+      id="ModelLab"
+      component={ModelLab}
+      width={1000}
+      height={1400}
+      defaultProps={{ phone: "s26", view: "back", light: true } satisfies ModelLabProps}
+    />
   </>
 );

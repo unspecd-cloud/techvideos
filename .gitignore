@@ -4,3 +4,4 @@ out
 .remotion
 *.log
 .stills.mjs
+.lab.mjs

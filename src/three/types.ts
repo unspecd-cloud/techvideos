@@ -128,6 +128,8 @@ export type BlueprintLens = {
   kind: "lens" | "flash" | "sensor" | "mic";
   /** How far the ring stands proud of the surface it sits on. */
   protrusion?: number;
+  /** Diameter of the glass inside the ring (defaults to 78% of the ring). */
+  glass?: number;
 };
 
 export type BlueprintCamera =
@@ -136,11 +138,14 @@ export type BlueprintCamera =
       style: "plateau";
       plateau: { top: number; height: number; inset: number; raise: number; bottomRadius: number };
       lenses: BlueprintLens[];
+      ringFinish?: "frame" | "body";
     }
   | {
       /** Individual rings, optionally some of them grouped on a slim island. */
       style: "rings";
       island?: { x: number; y: number; width: number; height: number; raise: number };
+      /** Ring finish: "frame" = frame-colored metal, "body" = body color. */
+      ringFinish?: "frame" | "body";
       lenses: BlueprintLens[];
     };
 
@@ -154,5 +159,7 @@ export type PhoneBlueprint = BlueprintBase & {
   bezel: number;
   frontCamera: { style: "punch-hole"; diameter: number; y: number } | { style: "island"; width: number; height: number; y: number };
   stylus?: { diameter: number; length: number; xFromLeftFront: number };
+  /** Side buttons, measured from the top edge. side: as seen from the front. */
+  buttons: { side: "left" | "right"; fromTop: number; length: number; accent?: boolean }[];
   finishes: BlueprintFinish[];
 };

@@ -151,7 +151,7 @@ export const bpMatteGlass = (color: string) =>
     sheen: 0.08,
     sheenRoughness: 0.7,
     sheenColor: new THREE.Color("#ffffff"),
-    envMapIntensity: 1.0,
+    envMapIntensity: 0.8,
   });
 
 /** Glossy glass window (color matched to the body). */

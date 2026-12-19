@@ -1,5 +1,6 @@
 import React from "react";
-import { AbsoluteFill, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Easing, useCurrentFrame } from "remotion";
+import { CHARGE_CLAIM, PEAK_NITS, brightnessRamp, chargeMinutesAt, chargeRamp, type Side } from "./screens";
 import { Scene3D } from "./Scene3D";
 import { b, durationInFrames, preroll } from "./timeline";
 import { names, priceRows, spec } from "./content";
@@ -36,6 +37,47 @@ const Num: React.FC<{ value: number; at: number; decimals?: number; unit?: strin
     />
     {unit ? <Unit>{unit}</Unit> : null}
   </>
+);
+
+/** Peak brightness, counting with the exact curve the 3D screens use (screens.ts). */
+const NitsCount: React.FC<{ side: Side }> = ({ side }) => {
+  const r = brightnessRamp(side);
+  return (
+    <>
+      <CountUp value={PEAK_NITS[side]} delay={r.at} durationInFrames={r.duration} easing={KEYNOTE_EASE} style={{ fontWeight: 700 }} />
+      <Unit>nits</Unit>
+    </>
+  );
+};
+
+/** Charge percent, in step with the phone's charging screen. */
+const ChargeCount: React.FC<{ side: Side }> = ({ side }) => {
+  const r = chargeRamp(side);
+  return (
+    <CountUp
+      value={CHARGE_CLAIM[side].pct}
+      delay={r.at}
+      durationInFrames={r.duration}
+      easing={Easing.linear}
+      suffix="%"
+      style={{ fontWeight: 700 }}
+    />
+  );
+};
+
+/** One clock for both phones: proof that both use the same time scale. */
+const ChargeClock: React.FC = () => {
+  const frame = useCurrentFrame();
+  const m = Math.floor(chargeMinutesAt(frame));
+  return (
+    <span style={{ marginLeft: 14, color: KEYNOTE.colors.unchanged, fontVariantNumeric: "tabular-nums" }}>· {m} min</span>
+  );
+};
+
+const Watts: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+  <div style={{ marginTop: 10, fontSize: 22, fontWeight: 500, color: KEYNOTE.colors.grey, letterSpacing: 0.2, whiteSpace: "nowrap" }}>
+    {children}
+  </div>
 );
 
 export { durationInFrames as S26_VS_IPHONE18_DURATION };
@@ -99,8 +141,8 @@ export const S26UltraVsIphone18ProMax: React.FC<S26VsIphone18Props> = ({ showSaf
       {...beat("display.brightness")}
       label="Peak brightness"
       cells={[
-        { value: <Num value={2600} at={b("display.brightness").start + 8} unit="nits" />, sub: "peak" },
-        { value: <Num value={3000} at={b("display.brightness").start + 16} unit="nits" />, sub: "outdoor" },
+        { value: <NitsCount side="s" />, sub: "peak" },
+        { value: <NitsCount side="i" />, sub: "outdoor" },
       ]}
     />
     <SpecColumns
@@ -145,18 +187,12 @@ export const S26UltraVsIphone18ProMax: React.FC<S26VsIphone18Props> = ({ showSaf
     />
     <PlaybackBeat />
     <SpecColumns
-      {...beat("battery.wired")}
-      label="Wired charging"
+      {...beat("battery.charging")}
+      label={<>Wired charging<ChargeClock /></>}
       cells={[
-        { value: <Num value={75} at={b("battery.wired").start + 8} suffix="%" />, sub: "30 min" },
-        { value: <Num value={50} at={b("battery.wired").start + 16} suffix="%" />, sub: "15 min" },
+        { value: <ChargeCount side="s" />, sub: `in ${CHARGE_CLAIM.s.min} min`, extra: <Watts>60 W wired · 25 W wireless</Watts> },
+        { value: <ChargeCount side="i" />, sub: `in ${CHARGE_CLAIM.i.min} min`, extra: <Watts>60 W adapter · 25 W MagSafe</Watts> },
       ]}
-    />
-    <SpecColumns
-      {...beat("battery.wireless")}
-      label="Wireless charging"
-      same
-      cells={[{ value: <>25<Unit>W</Unit></> }, { value: <>25<Unit>W</Unit></> }]}
     />
     <SpecColumns {...beat("extras.pen")} valueSize={50} cells={[{ value: "S Pen", tag: "Only" }, { value: "Satellite SOS", tag: "Only" }]} />
     <SpecColumns
