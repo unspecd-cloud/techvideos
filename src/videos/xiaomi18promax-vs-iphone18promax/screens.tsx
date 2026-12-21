@@ -102,12 +102,37 @@ export const RearClock: React.FC = () => (
   </Rear>
 );
 
+/** Original wallpaper for the rear display (not the front one): moonlit ridges, edge to edge.
+ *  The lenses cover the left third, so the moon sits on the right. */
 export const RearWallpaper: React.FC = () => (
-  <Rear>
-    <div style={{ height: 520, aspectRatio: "1208 / 2624", borderRadius: 34, overflow: "hidden", boxShadow: "0 0 0 2px rgba(255,255,255,0.12)" }}>
-      <Img src={staticFile("wallpapers/xiaomi18promax.png")} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
-    </div>
-  </Rear>
+  <AbsoluteFill style={{ background: "#050b18" }}>
+    <svg width="976" height="596" viewBox="0 0 976 596">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#0a1a3a" />
+          <stop offset="0.5" stopColor="#2c5688" />
+          <stop offset="0.8" stopColor="#8fb4cf" />
+        </linearGradient>
+        <radialGradient id="halo">
+          <stop offset="0" stopColor="#ffffff" stopOpacity="0.45" />
+          <stop offset="1" stopColor="#ffffff" stopOpacity="0" />
+        </radialGradient>
+        {[["r1", "#6d96b8", "#8fb4cf"], ["r2", "#3a658f", "#6b93b5"], ["r3", "#1c3f66", "#3d678f"], ["r4", "#081a33", "#1a3a5f"]].map(([id, a, b]) => (
+          <linearGradient key={id} id={id} x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor={a} />
+            <stop offset="1" stopColor={b} />
+          </linearGradient>
+        ))}
+      </defs>
+      <rect width="976" height="596" fill="url(#sky)" />
+      <circle cx="700" cy="190" r="210" fill="url(#halo)" />
+      <circle cx="700" cy="190" r="62" fill="#f4f8fc" />
+      <path fill="url(#r1)" d="M0 350 C120 300 210 330 320 345 C430 360 500 270 590 285 C690 300 740 350 830 325 C900 305 940 290 976 300 V596 H0Z" />
+      <path fill="url(#r2)" d="M0 400 C110 420 220 350 350 375 C470 400 540 420 640 375 C730 335 800 350 976 400 V596 H0Z" />
+      <path fill="url(#r3)" d="M0 470 C150 410 260 440 400 465 C540 490 640 460 750 430 C850 405 920 430 976 450 V596 H0Z" />
+      <path fill="url(#r4)" d="M0 520 C160 500 300 530 450 525 C620 520 760 490 976 535 V596 H0Z" />
+    </svg>
+  </AbsoluteFill>
 );
 
 export const RearCharge: React.FC = () => {

@@ -135,8 +135,8 @@ const Hook: React.FC = () => {
           vs
         </div>
       </Reveal>
-      <Reveal tIn={1.1} tOut={L} style={{ position: "absolute", top: GRID.blockY + 20, left: 0, width: W - 120, paddingLeft: 120, textAlign: "center", fontFamily: TYPE.family, color: C.text, ...TYPE.line }}>
-        The real differences
+      <Reveal tIn={0.3} tOut={L} style={{ position: "absolute", top: GRID.blockY + 20, left: 0, width: W - 120, paddingLeft: 120, textAlign: "center", fontFamily: TYPE.family, color: C.text, ...TYPE.line }}>
+        One of these is overpriced
       </Reveal>
     </>
   );
@@ -275,7 +275,7 @@ const Camera: React.FC = () => {
     <>
       <SectionLabel text="Camera" tOut={out} />
       {[0, 1].map((i) => {
-        const t0 = i === 0 ? 0.6 : 4.0;
+        const t0 = i === 0 ? 0.6 : 4.3;
         return (
           <Col key={i} i={i as 0 | 1} y={y}>
             <Reveal tIn={t0} tOut={out} style={{ ...TYPE.name, color: C.dim }}>

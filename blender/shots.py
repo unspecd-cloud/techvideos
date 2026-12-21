@@ -238,18 +238,17 @@ def shot_performance(t):
 
 # ---------------------------------------------------------------- camera systems (macro)
 def shot_camera(t):
+    """Xiaomi lenses close -> whole island, pan, iPhone plateau -> lenses close (mirrored, so
+    both phones get the same distances). No depth of field: everything stays sharp."""
     s = base_state(t)
     s["xi"]["rotz"] = s["ip"]["rotz"] = 180.0
-    zc = 0.137
-    xi_l, xi_r = XI_X - 0.03, XI_X + 0.012
-    ip_l, ip_r = IP_X - 0.03, IP_X + 0.012
-    cx = keys(t, [(0.0, xi_l), (3.6, xi_r), (4.4, ip_l), (8.0, ip_r)])
-    tx = keys(t, [(0.0, XI_X - 0.012), (3.6, XI_X + 0.004), (4.4, IP_X - 0.02), (8.0, IP_X - 0.006)])
-    s["cam"] = {"loc": (cx, -0.17, zc + 0.012 + drift(t, 0.002, 6.0)), "target": (tx, 0.0, zc - 0.004),
-                "lens": 100.0, "shift": (0.0, -0.05), "fstop": 4.0, "focus": None}
-    # the strip light passes over each camera system so the lenses catch it one after another
-    sx = keys(t, [(0.0, XI_X - 0.09), (3.8, XI_X + 0.06), (4.2, IP_X - 0.09), (8.0, IP_X + 0.06)])
-    s["sweep"] = (sx, 3.0)
+    close, wide = 0.21, 0.34
+    x = keys(t, [(0.0, -0.0805), (3.4, XI_X), (4.6, IP_X), (8.0, 0.038)])
+    dist = keys(t, [(0.0, close), (3.4, wide), (4.6, wide), (8.0, close)])
+    z = 0.137 + drift(t, 0.0008, 6.0)
+    s["cam"] = {"loc": (x, -dist, z), "target": (x, 0.0, z), "lens": 100.0, "shift": (0.0, -0.177),
+                "fstop": None, "focus": None}
+    # no strip light here: its mirror image would cover the rear display as a grey band
     return s
 
 
