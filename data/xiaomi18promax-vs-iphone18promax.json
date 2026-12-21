@@ -1,0 +1,208 @@
+{
+  "composition": "xiaomi18promax-vs-iphone18promax",
+  "dateChecked": "2026-12-21",
+  "notes": [
+    "Specs only from the official manufacturer sites. Values not published there are omitted, never guessed.",
+    "Not published by either manufacturer: camera bump height. Not published by Apple: RAM, battery capacity in mAh. Not published by Xiaomi: official charge-time claims.",
+    "Xiaomi mi.com pages were read in a real browser (automated fetch returns HTTP 403)."
+  ],
+  "sources": {
+    "xiaomiSpecs": "https://www.mi.com/global/product/xiaomi-18-pro-max/specs/",
+    "xiaomiOverview": "https://www.mi.com/global/product/xiaomi-18-pro-max/",
+    "xiaomiBuyDE": "https://www.mi.com/de/product/xiaomi-18-pro-max/buy/",
+    "xiaomiBuyDE512": "https://www.mi.com/de/product/xiaomi-18-pro-max/buy/?gid=4223719238",
+    "xiaomiUS": "https://www.mi.com/us/",
+    "xiaomiUSProduct": "https://www.mi.com/us/product/xiaomi-18-pro-max/",
+    "appleSpecs": "https://www.apple.com/iphone-18-pro/specs/",
+    "appleBuyUS": "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+    "appleBuyDE": "https://www.apple.com/de/shop/buy-iphone/iphone-18-pro"
+  },
+  "phones": {
+    "xiaomi": {
+      "name": "Xiaomi 18 Pro Max",
+      "specs": {
+        "dimensions": {
+          "variants": [
+            { "colors": ["Velvet Red", "Black", "White"], "heightMm": 163.39, "widthMm": 77.6, "thicknessMm": 8.39, "weightG": 229 },
+            { "colors": ["Cosmic Blue"], "heightMm": 163.39, "widthMm": 77.6, "thicknessMm": 8.47, "weightG": 234 }
+          ],
+          "source": "xiaomiSpecs"
+        },
+        "colors": { "value": ["White", "Black", "Cosmic Blue", "Velvet Red"], "source": "xiaomiSpecs" },
+        "bezelMm": { "value": 0.99, "source": "xiaomiOverview" },
+        "display": {
+          "sizeIn": 6.9,
+          "name": "Xiaomi Privacy Display",
+          "panel": "Xiaomi-custom M11 display panel",
+          "glass": "Xiaomi Shield Glass 3.0",
+          "resolution": "2624 x 1208",
+          "ppi": 419,
+          "refreshHz": "1-120Hz LTPO",
+          "touchSamplingHz": 300,
+          "peakBrightnessNits": 4000,
+          "peakBrightnessLabel": "4000 nits multi-scenario peak brightness",
+          "colorDepthBit": 12,
+          "colorGamut": "BT.2020",
+          "dimming": "DC dimming",
+          "hdr": ["HDR10+", "Dolby Vision"],
+          "source": "xiaomiSpecs"
+        },
+        "rearDisplay": {
+          "sizeIn": 2.9,
+          "type": "AMOLED",
+          "glass": "Corning Gorilla Glass Victus 2",
+          "resolution": "976 x 596",
+          "ppi": 400,
+          "refreshHz": "1-120Hz",
+          "colorGamut": "BT.2020",
+          "peakBrightnessNits": 4000,
+          "peakBrightnessLabel": "4000 nits multi-scenario peak brightness",
+          "features": ["Back Display Preview (rear camera selfies)"],
+          "source": "xiaomiSpecs"
+        },
+        "chip": {
+          "name": "Snapdragon 8 Elite Extreme Gen 6",
+          "process": "2nm",
+          "cpu": "2 x Prime Core up to 5GHz, 6 x Performance Core",
+          "gpu": "Adreno GPU",
+          "cooling": "Xiaomi 3D IceLoop system",
+          "source": "xiaomiSpecs"
+        },
+        "memory": { "ramType": "LPDDR5X", "storageType": "UFS 4.1", "configs": ["12GB+256GB", "12GB+512GB", "16GB+1TB"], "source": "xiaomiSpecs" },
+        "rearCameras": {
+          "lens": "Leica VARIO-SUMMILUX 1:1.67-2.4/17-75 ASPH.",
+          "main": { "mp": 200, "focalMm": 23, "sensor": "Light Fusion 960L", "sensorSize": "1/1.28\"", "aperture": "f/1.67", "ois": true, "hdr": "LOFIC HDR" },
+          "telephoto": { "mp": 200, "focalMm": 75, "sensor": "Samsung HP5", "sensorSize": "1/1.56\"", "aperture": "f/2.4", "ois": true },
+          "ultraWide": { "mp": 50, "sensor": "OV51D", "sensorSize": "1/2.87\"", "aperture": "f/2.4", "fovDeg": 102 },
+          "focalRangeMm": "17-75",
+          "digitalZoomMax": "120x",
+          "macroCm": { "value": 12, "source": "xiaomiOverview" },
+          "video": "8K Dolby Vision at 30fps; 4K Dolby Vision up to 120fps; Log up to 4K 120fps",
+          "source": "xiaomiSpecs"
+        },
+        "frontCamera": { "mp": 50, "aperture": "f/2.2", "focalMm": 21, "autofocus": true, "source": "xiaomiSpecs" },
+        "battery": { "capacityMah": 7050, "label": "7050mAh (typ) Xiaomi Silicon-carbon Battery", "source": "xiaomiSpecs",
+          "videoPlaybackH": 38, "videoPlaybackSource": "user-supplied 2026-12-21 (not on mi.com specs page)" },
+        "brightnessUserNote": { "value": "Peak (10% patch, HDR) 4,000 nits", "source": "user-supplied 2026-12-21" },
+        "charging": {
+          "wiredW": 100, "wiredLabel": "100W HyperCharge",
+          "wirelessW": 50, "wirelessLabel": "50W Wireless HyperCharge",
+          "officialTimeClaims": null,
+          "fullChargeMinutesWired": 51, "fullChargeMinutesWireless": 89,
+          "fullChargeSource": "user-supplied 2026-12-21: 'Xiaomi official / GSMArena (Smart Charging off)'; not found on mi.com",
+          "adapterInBox": false,
+          "source": "xiaomiSpecs"
+        },
+        "ipRating": { "value": "IP68 (6 m, 30 min)", "source": "xiaomiSpecs" },
+        "biometrics": { "value": ["Ultrasonic in-screen fingerprint sensor", "AI face unlock"], "source": "xiaomiSpecs" },
+        "connectivity": { "wifi": "Wi-Fi 7", "bluetooth": "Bluetooth 6.0", "nfc": true, "sim": "Dual SIM (nano + nano / nano + eSIM / eSIM + eSIM)", "irBlaster": true, "source": "xiaomiSpecs" },
+        "audio": { "value": "Triple stereo speakers, 4-mic array, Dolby Atmos", "source": "xiaomiSpecs" },
+        "os": { "value": "Xiaomi HyperOS 4", "source": "xiaomiSpecs" },
+        "inBox": { "value": "Phone, USB Type-C cable, SIM tool, protective case (no charger)", "source": "xiaomiSpecs" }
+      }
+    },
+    "iphone": {
+      "name": "iPhone 18 Pro Max",
+      "specs": {
+        "dimensions": {
+          "variants": [ { "colors": ["Black", "Silver", "Glacier", "Burgundy"], "heightMm": 163.4, "widthMm": 78.0, "thicknessMm": 8.75, "weightG": 249 } ],
+          "note": "Size and weight vary by configuration and manufacturing process.",
+          "source": "appleSpecs"
+        },
+        "colors": { "value": ["Black", "Silver", "Glacier", "Burgundy"], "source": "appleSpecs" },
+        "materials": { "value": "Aluminum unibody design, Ceramic Shield 2 front, Ceramic Shield back", "source": "appleSpecs" },
+        "display": {
+          "sizeIn": 6.9,
+          "type": "Super Retina XDR OLED",
+          "resolution": "2868 x 1320",
+          "ppi": 460,
+          "refreshHz": "ProMotion adaptive up to 120Hz",
+          "typicalMaxNits": 1000,
+          "peakHdrNits": 1600,
+          "peakBrightnessNits": 3000,
+          "peakBrightnessLabel": "3000 nits peak brightness (outdoor)",
+          "minNits": 1,
+          "features": ["Dynamic Island", "Always-On display", "True Tone", "P3"],
+          "source": "appleSpecs"
+        },
+        "chip": {
+          "name": "A20 Pro",
+          "cpu": "6-core CPU with 2 super cores and 4 efficiency cores",
+          "gpu": "7-core GPU with Neural Accelerators",
+          "neuralEngine": "Dual 16-core Neural Engine",
+          "source": "appleSpecs"
+        },
+        "memory": { "ramGB": 12, "ramSource": "user-supplied (2026-12-21); Apple does not list RAM on apple.com", "configs": ["256GB", "512GB", "1TB", "2TB"], "source": "appleSpecs" },
+        "rearCameras": {
+          "main": { "mp": 48, "name": "Fusion Main", "focalMm": 24, "aperture": "variable f/1.48, f/1.8, f/2.8, f/4.0", "ois": "second-generation sensor-shift" },
+          "telephoto": { "mp": 48, "name": "Fusion Telephoto", "focalMm": 100, "zoom": "4x", "aperture": "f/2.8", "ois": "3D sensor-shift", "design": "tetraprism" },
+          "ultraWide": { "mp": 48, "name": "Fusion Ultra Wide", "focalMm": 13, "aperture": "f/2.2", "fovDeg": 120 },
+          "opticalQualityZoom": "8x in (200 mm), 2x out; 16x optical-quality zoom range",
+          "digitalZoomMax": "40x",
+          "lidar": true,
+          "lensCover": "Sapphire crystal",
+          "video": "4K Dolby Vision up to 120fps (Fusion Main); ProRes up to 4K 120fps external; Apple Log 2",
+          "source": "appleSpecs"
+        },
+        "frontCamera": { "mp": 18, "name": "Center Stage camera", "aperture": "f/1.9", "autofocus": true, "source": "appleSpecs" },
+        "battery": { "capacityMah": 5391, "capacitySource": "user-supplied 2026-12-21 (Apple does not list mAh)",
+          "videoPlaybackUserH": 43, "videoPlaybackConflict": "user says 43 h; apple.com specs say 'Video playback: Up to 45 hours'",
+          "videoPlaybackH": 45, "streamedPlaybackH": 40, "typicalUseH": 30, "source": "appleSpecs" },
+        "charging": {
+          "wiredW": null,
+          "wiredClaim": "Up to 50% in around 15 minutes with 60W-capable adapter or higher",
+          "wiredAdapterW": 60,
+          "wiredMinutesTo50": 15,
+          "wirelessW": 25,
+          "wirelessLabel": "MagSafe and Qi2 wireless charging up to 25W",
+          "wirelessClaim": "Up to 50% in 30 minutes with 35W adapter or higher and MagSafe Charger",
+          "wirelessMinutesTo50": 30,
+          "fullChargeMinutesWired": 55, "fullChargeMinutesWireless": 99,
+          "fullChargeSource": "user-supplied 2026-12-21; Apple publishes only 0-50% times",
+          "source": "appleSpecs"
+        },
+        "ipRating": { "value": "IP68 (6 m, 30 min)", "source": "appleSpecs" },
+        "biometrics": { "value": ["Face ID"], "source": "appleSpecs" },
+        "buttons": { "value": ["Action button", "Camera Control"], "source": "appleSpecs" },
+        "connectivity": {
+          "wifi": "Wi-Fi 7", "bluetooth": "Bluetooth 6", "nfc": true, "uwb": "second-generation Ultra Wideband chip",
+          "satellite": ["Emergency SOS", "Roadside Assistance", "Messages", "Find My"],
+          "usb": "USB-C, USB 3 up to 10Gb/s, DisplayPort", "sim": "Dual eSIM, no physical SIM",
+          "source": "appleSpecs"
+        },
+        "os": { "value": "iOS 27", "source": "appleSpecs" }
+      }
+    }
+  },
+  "pricing": {
+    "xiaomi": [
+      { "storage": "256GB", "ramGB": 12, "eur": 1599.90, "usd": null, "usStatus": "Not sold in the US", "availability": "available", "sourceEUR": "xiaomiBuyDE", "sourceUS": "xiaomiUSProduct" },
+      { "storage": "512GB", "ramGB": 12, "eur": 1799.90, "usd": null, "usStatus": "Not sold in the US", "availability": "available", "sourceEUR": "xiaomiBuyDE512", "sourceUS": "xiaomiUSProduct" },
+      { "storage": "1TB", "ramGB": 16, "eur": 1999.90, "eurSource": "user-supplied 2026-12-21 (not offered on mi.com/de buy page when checked)", "usd": null, "usStatus": "Not sold in the US", "availability": "listed in global specs", "sourceConfig": "xiaomiSpecs" }
+    ],
+    "xiaomiUSCheck": "mi.com/us has no smartphone category (only wearables, smart home, lifestyle, support); https://www.mi.com/us/product/xiaomi-18-pro-max/ returns 404.",
+    "xiaomiPromotionsNotIncluded": [
+      "Trade-in bonus up to 150 EUR",
+      "Gift: Xiaomi Magnetic Remote Stand + Silicone Magnetic Case",
+      "10% coupon for new users only",
+      "Dragonpass + Google AI Pro / YouTube Premium / Spotify Premium trials",
+      "4x Mi Points (up to 6396)",
+      "0% financing 24 months"
+    ],
+    "iphone": [
+      { "storage": "256GB", "ramGB": 12, "ramSource": "user-supplied", "usd": 1299.00, "eur": 1599.00, "availability": "available (buy link shown, no pre-order notice)", "sourceUSD": "appleBuyUS", "sourceEUR": "appleBuyDE" },
+      { "storage": "512GB", "ramGB": 12, "ramSource": "user-supplied", "usd": 1499.00, "eur": 1849.00, "availability": "available (buy link shown, no pre-order notice)", "sourceUSD": "appleBuyUS", "sourceEUR": "appleBuyDE" },
+      { "storage": "1TB", "ramGB": 12, "ramSource": "user-supplied", "usd": 1899.00, "eur": 2349.00, "availability": "available (buy link shown, no pre-order notice)", "sourceUSD": "appleBuyUS", "sourceEUR": "appleBuyDE" },
+      { "storage": "2TB", "ramGB": 12, "ramSource": "user-supplied", "usd": 2499.00, "eur": 3099.00, "availability": "available (buy link shown, no pre-order notice)", "sourceUSD": "appleBuyUS", "sourceEUR": "appleBuyDE" }
+    ],
+    "iphonePriceNotes": [
+      "USD: unlocked full retail price ('Connect on your own later'), before sales tax.",
+      "EUR: includes 19% VAT, Germany.",
+      "Pro Max identified on the buy pages by the 6.9-inch-display SKU slugs."
+    ],
+    "iphonePromotionsNotIncluded": [
+      "US carrier offers (AT&T, T-Mobile, Verizon trade-in / no-trade-in savings, worded for iPhone 18 Pro)",
+      "DE: 3 months of selected Apple services free with a new device"
+    ]
+  }
+}

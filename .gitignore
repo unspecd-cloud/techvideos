@@ -4,3 +4,10 @@ out
 .remotion
 *.log
 .stills.mjs
+
+# Blender render caches (re-render with blender/render.py)
+public/renders/
+review/preview_frames/
+review/*.mp4
+__pycache__/
+review/final_frames/

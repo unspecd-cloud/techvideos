@@ -22,6 +22,7 @@ Every video is a Remotion *composition*, registered in `src/Root.tsx`:
 | `Demo` | Showcase of every component (fictional devices) | 27.5 s |
 | `iphone-16-17-18-pro` | iPhone 16 Pro vs 17 Pro vs 18 Pro comparison | 47 s |
 | `PhoneLookDev` | Still image for tuning the 3D phone materials | still |
+| `xiaomi18promax-vs-iphone18promax` | Xiaomi 18 Pro Max vs iPhone 18 Pro Max (Blender + Remotion) | 77 s |
 
 **1. Install once** (Node 18+):
 
@@ -143,3 +144,39 @@ Edit `src/lib/demoData.ts`: contenders (name and `PhoneConfig`) and rounds (cate
   - `index.tsx`: the composition.
 
 To change a timing, edit the beat lengths in `timeline.ts`; everything else follows.
+
+## Xiaomi 18 Pro Max vs iPhone 18 Pro Max (Blender + Remotion)
+
+The phones are photoreal Blender renders (Cycles for hook and outro, EEVEE for the rest). Remotion adds all text, numbers, lines, tables and the edit.
+
+| Path | What it is |
+| --- | --- |
+| `data/xiaomi18promax-vs-iphone18promax.json` | Every spec and price with its source (mi.com, apple.com; user-supplied values are marked) |
+| `references/` | Photos used only as modeling references (never as textures) |
+| `blender/phones.py`, `geo.py`, `materials.py` | Procedural 1:1 models built from the measurements in `MEASUREMENTS` |
+| `blender/verify.py` | Orthographic renders overlaid on the reference photos → `review/overlays/` |
+| `blender/shots.py` | Every camera / phone move as a function of time (one shared easing curve) |
+| `blender/render.py` | Renders all shots → `public/renders/<mode>/<shot>/` |
+| `src/videos/xiaomi18promax-vs-iphone18promax/timeline.json` | Section timing shared by Blender and Remotion |
+| `public/screens/` | Rear-display and charging screen textures (rendered by Remotion, used by Blender) |
+
+**Re-render everything** (Blender 5.3, NVIDIA GPU with OptiX):
+
+```bash
+# 1. screen textures (only after changing screens.tsx)
+npx remotion still xvi-rear-clock public/screens/rear_clock.png
+npx remotion still xvi-rear-wallpaper public/screens/rear_wallpaper.png
+npx remotion render xvi-rear-charge public/screens/rear_charge.mp4 --crf=10
+npx remotion render xvi-charge-xiaomi public/screens/charge_xiaomi.mp4 --crf=10
+npx remotion render xvi-charge-iphone public/screens/charge_iphone.mp4 --crf=10
+
+# 2. phones: preview = 50 % size, 32 samples, every 2nd frame (~8 min); final ≈ 2 h on an RTX 3060
+blender -b --factory-startup -P blender/render.py -- --mode preview
+blender -b --factory-startup -P blender/render.py -- --mode final
+blender -b --factory-startup -P blender/render.py -- --mode final --shots hook,outro   # single shots
+
+# 3. edit
+npx remotion render xiaomi18promax-vs-iphone18promax out/xiaomi18promax-vs-iphone18promax.mp4 --props='{"mode":"final"}' --concurrency=12
+```
+
+Use `--props='{"mode":"preview"}'` to edit with the preview renders. `--frames 3` on `render.py` renders only 3 frames per shot as a timing probe.

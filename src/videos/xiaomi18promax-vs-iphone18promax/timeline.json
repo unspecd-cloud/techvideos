@@ -1,0 +1,50 @@
+{
+  "_doc": "Single source of timing for Blender (blender/shots.py) and Remotion. Seconds; section-relative where noted.",
+  "fps": 60,
+  "ease": [0.45, 0.0, 0.15, 1.0],
+  "sections": [
+    { "id": "hook", "start": 0.0, "end": 4.0, "engine": "CYCLES" },
+    { "id": "design", "start": 4.0, "end": 12.0, "engine": "EEVEE" },
+    { "id": "display", "start": 12.0, "end": 22.0, "engine": "EEVEE" },
+    { "id": "rear", "start": 22.0, "end": 28.0, "engine": "EEVEE" },
+    { "id": "performance", "start": 28.0, "end": 35.0, "engine": "EEVEE" },
+    { "id": "camera", "start": 35.0, "end": 43.0, "engine": "EEVEE" },
+    { "id": "battery", "start": 43.0, "end": 52.0, "engine": "EEVEE" },
+    { "id": "extras", "start": 52.0, "end": 58.5, "engine": "EEVEE" },
+    { "id": "price", "start": 58.5, "end": 66.5, "engine": "STILL" },
+    { "id": "who", "start": 66.5, "end": 73.0, "engine": "STILL" },
+    { "id": "outro", "start": 73.0, "end": 77.0, "engine": "CYCLES" }
+  ],
+  "textIn": 0.4,
+  "textOut": 0.4,
+  "shotFade": 0.25,
+  "design": { "turnEnd": 3.0, "lineIn": 3.0, "weightIn": 3.4, "countEnd": 4.4 },
+  "brightness": {
+    "rowsIn": [0.3, 0.7, 1.1],
+    "rowsOut": 5.6,
+    "dimStart": 5.6,
+    "dimEnd": 6.0,
+    "riseStart": 6.0,
+    "xiaomiRiseEnd": 7.4,
+    "iphoneRiseEnd": 7.05,
+    "normal": 1.0,
+    "dim": 0.16,
+    "xiaomiMax": 2.6,
+    "iphoneMax": 1.95,
+    "xiaomiNits": 4000,
+    "iphoneNits": 3000
+  },
+  "charging": {
+    "capacityIn": 0.3,
+    "capacityCountEnd": 1.3,
+    "plugStart": 1.6,
+    "plugEnd": 2.1,
+    "raceStart": 2.2,
+    "secondsPerChargeMinute": 0.054545,
+    "xiaomiMinutes": 51,
+    "iphoneMinutes": 55,
+    "labelsIn": 2.6,
+    "turnStart": 6.0,
+    "turnEnd": 7.4
+  }
+}
