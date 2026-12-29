@@ -1,0 +1,417 @@
+{
+  "series": "SAME PRICE #01",
+  "status": "approved",
+  "date_checked": "2026-12-29",
+  "notes": [
+    "Android battery values are the advertised (typical) capacity from the manufacturer. Apple does not advertise mAh; iPhone values are from Apple's official EU product information sheets (rated capacity).",
+    "usd is the unlocked regular price before US sales tax. eur is the German store price."
+  ],
+  "pairs": [
+    {
+      "pair": 1,
+      "iphone": {
+        "model": "iPhone 18 Pro Max",
+        "storage": "256 GB",
+        "usd": 1299,
+        "eur": 1599,
+        "price_sources": {
+          "us": "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+          "de": "https://www.apple.com/de/shop/buy-iphone/iphone-18-pro"
+        },
+        "spec_sources": [
+          "https://www.apple.com/iphone-18-pro/specs/"
+        ],
+        "image": "iphone-18-pro-max-back.png"
+      },
+      "android": {
+        "model": "Galaxy S26 Ultra",
+        "storage": "256 GB",
+        "usd": 1399.99,
+        "eur": 1549,
+        "price_sources": {
+          "us": "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/",
+          "de": "https://www.samsung.com/de/smartphones/galaxy-s26-ultra/buy/"
+        },
+        "spec_sources": [
+          "https://www.samsung.com/de/smartphones/galaxy-s26-ultra/specs/",
+          "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/compare/"
+        ],
+        "price_note": "Regular price; on sale for $1,049.99 on the check date.",
+        "image": "galaxy-s26-ultra-back.png"
+      },
+      "specs": [
+        {
+          "label": "MAIN CAMERA",
+          "iphone": "48 MP",
+          "android": "200 MP"
+        },
+        {
+          "label": "MAX ZOOM",
+          "iphone": "40x",
+          "android": "100x"
+        },
+        {
+          "label": "OPTICAL ZOOM",
+          "iphone": "4x",
+          "android": "5x",
+          "hide": true
+        },
+        {
+          "label": "RESOLUTION",
+          "iphone": "2868×1320",
+          "android": "3120×1440"
+        }
+      ],
+      "usd_diff_percent": 7.8,
+      "badge": "≈"
+    },
+    {
+      "pair": 2,
+      "iphone": {
+        "model": "iPhone 18 Pro",
+        "storage": "256 GB",
+        "usd": 1199,
+        "eur": 1449,
+        "price_sources": {
+          "us": "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+          "de": "https://www.apple.com/de/shop/buy-iphone/iphone-18-pro"
+        },
+        "spec_sources": [
+          "https://www.apple.com/iphone-18-pro/specs/"
+        ],
+        "image": "iphone-18-pro-back.png"
+      },
+      "android": {
+        "model": "Pixel 11 Pro",
+        "storage": "512 GB",
+        "usd": 1219,
+        "eur": 1329,
+        "price_sources": {
+          "us": "https://store.google.com/us/config/pixel_11_pro?hl=en-US",
+          "de": "https://store.google.com/de/config/pixel_11_pro?hl=de"
+        },
+        "spec_sources": [
+          "https://store.google.com/us/product/pixel_11_pro_specs?hl=en-US"
+        ],
+        "image": "pixel-11-pro-back.png"
+      },
+      "specs": [
+        {
+          "label": "STORAGE",
+          "iphone": "256 GB",
+          "android": "512 GB"
+        },
+        {
+          "label": "BRIGHTNESS",
+          "iphone": "3,000 nits",
+          "android": "3,600 nits",
+          "hide": true
+        },
+        {
+          "label": "SELFIE CAMERA",
+          "iphone": "18 MP",
+          "android": "42 MP"
+        },
+        {
+          "label": "MAX ZOOM",
+          "iphone": "40x",
+          "android": "120x"
+        }
+      ],
+      "usd_diff_percent": 1.7,
+      "badge": "="
+    },
+    {
+      "pair": 3,
+      "iphone": {
+        "model": "iPhone Air",
+        "storage": "256 GB",
+        "usd": 1099,
+        "eur": 1299,
+        "price_sources": {
+          "us": "https://www.apple.com/shop/buy-iphone/iphone-air",
+          "de": "https://www.apple.com/de/shop/buy-iphone/iphone-air"
+        },
+        "spec_sources": [
+          "https://www.apple.com/iphone-air/specs/",
+          "https://regulatoryinfo.apple.com/cwt/api/ext/file?fileId=energyLabels/A3517_V1/A3517/A3517_Product_Information_Sheet_DE_German.pdf"
+        ],
+        "image": "iphone-air-back.png"
+      },
+      "android": {
+        "model": "Galaxy S26+",
+        "storage": "256 GB",
+        "usd": 1199.99,
+        "eur": 1349,
+        "price_sources": {
+          "us": "https://www.samsung.com/us/smartphones/galaxy-s26-plus/buy/galaxy-s26-plus-256gb-unlocked-sku-sm-s947ulbaxaa/",
+          "de": "https://www.samsung.com/de/smartphones/galaxy-s26/buy/"
+        },
+        "spec_sources": [
+          "https://www.samsung.com/de/smartphones/galaxy-s26/specs/",
+          "https://www.samsung.com/us/smartphones/galaxy-s26/"
+        ],
+        "image": "galaxy-s26-plus-back.png"
+      },
+      "specs": [
+        {
+          "label": "BATTERY",
+          "iphone": "3,149 mAh",
+          "android": "4,900 mAh"
+        },
+        {
+          "label": "REAR CAMERAS",
+          "iphone": "1",
+          "android": "3"
+        },
+        {
+          "label": "MAX ZOOM",
+          "iphone": "10x",
+          "android": "30x"
+        },
+        {
+          "label": "RESOLUTION",
+          "iphone": "2736×1260",
+          "android": "3120×1440",
+          "hide": true
+        }
+      ],
+      "usd_diff_percent": 9.2,
+      "badge": "≈"
+    },
+    {
+      "pair": 4,
+      "iphone": {
+        "model": "iPhone 17",
+        "storage": "256 GB",
+        "usd": 929,
+        "eur": 1099,
+        "price_sources": {
+          "us": "https://www.apple.com/shop/buy-iphone/iphone-17",
+          "de": "https://www.apple.com/de/shop/buy-iphone/iphone-17"
+        },
+        "spec_sources": [
+          "https://www.apple.com/iphone-17/specs/",
+          "https://regulatoryinfo.apple.com/cwt/api/ext/file?fileId=energyLabels/A3520_V1/A3520/A3520_Product_Information_Sheet_DE_German.pdf"
+        ],
+        "price_note": "Unlocked. $899 requires carrier activation.",
+        "image": "iphone-17-back.png"
+      },
+      "android": {
+        "model": "Pixel 11",
+        "storage": "256 GB",
+        "usd": 899,
+        "eur": 999,
+        "price_sources": {
+          "us": "https://store.google.com/us/config/pixel_11?hl=en-US",
+          "de": "https://store.google.com/de/config/pixel_11?hl=de"
+        },
+        "spec_sources": [
+          "https://store.google.com/us/product/pixel_11_specs?hl=en-US"
+        ],
+        "image": "pixel-11-back.png"
+      },
+      "specs": [
+        {
+          "label": "BATTERY",
+          "iphone": "3,692 mAh",
+          "android": "4,985 mAh"
+        },
+        {
+          "label": "OPTICAL ZOOM",
+          "iphone": "2x",
+          "android": "5x",
+          "hide": true
+        },
+        {
+          "label": "MAX ZOOM",
+          "iphone": "10x",
+          "android": "30x"
+        },
+        {
+          "label": "REAR CAMERAS",
+          "iphone": "2",
+          "android": "3"
+        }
+      ],
+      "usd_diff_percent": -3.2,
+      "badge": "≈",
+      "replaced_android": "OnePlus 15 (no longer sold in the official US/German stores)"
+    },
+    {
+      "pair": 5,
+      "iphone": {
+        "model": "iPhone 16",
+        "storage": "128 GB",
+        "usd": 829,
+        "eur": 999,
+        "price_sources": {
+          "us": "https://www.apple.com/shop/buy-iphone/iphone-16",
+          "de": "https://www.apple.com/de/shop/buy-iphone/iphone-16"
+        },
+        "spec_sources": [
+          "https://support.apple.com/en-us/121029",
+          "https://regulatoryinfo.apple.com/cwt/api/ext/file?fileId=energyLabels/A3287_V1/A3287/A3287_Product_Information_Sheet_DE_German.pdf"
+        ],
+        "price_note": "Unlocked. $799 requires carrier activation.",
+        "image": "iphone-16-back.png"
+      },
+      "android": {
+        "model": "Pixel 10",
+        "storage": "128 GB",
+        "usd": 799,
+        "eur": 799,
+        "price_sources": {
+          "us": "https://store.google.com/us/config/pixel_10?hl=en-US",
+          "de": "https://store.google.com/de/config/pixel_10?hl=de"
+        },
+        "spec_sources": [
+          "https://store.google.com/us/product/pixel_10_specs?hl=en-US"
+        ],
+        "image": "pixel-10-back.png"
+      },
+      "specs": [
+        {
+          "label": "BATTERY",
+          "iphone": "3,561 mAh",
+          "android": "4,970 mAh"
+        },
+        {
+          "label": "BRIGHTNESS",
+          "iphone": "2,000 nits",
+          "android": "3,000 nits"
+        },
+        {
+          "label": "OPTICAL ZOOM",
+          "iphone": "2x",
+          "android": "5x",
+          "hide": true
+        },
+        {
+          "label": "REAR CAMERAS",
+          "iphone": "2",
+          "android": "3"
+        }
+      ],
+      "usd_diff_percent": -3.6,
+      "badge": "≈"
+    },
+    {
+      "pair": 6,
+      "iphone": {
+        "model": "iPhone 17e",
+        "storage": "256 GB",
+        "usd": 699,
+        "eur": 849,
+        "price_sources": {
+          "us": "https://www.apple.com/shop/buy-iphone/iphone-17e",
+          "de": "https://www.apple.com/de/shop/buy-iphone/iphone-17e"
+        },
+        "spec_sources": [
+          "https://www.apple.com/iphone-17e/specs/",
+          "https://regulatoryinfo.apple.com/cwt/api/ext/file?fileId=energyLabels/A3634_V1/A3634/A3634_Product_Information_Sheet_DE_German.pdf"
+        ],
+        "image": "iphone-17e-back.png"
+      },
+      "android": {
+        "model": "Pixel 10a",
+        "storage": "256 GB",
+        "usd": 699,
+        "eur": 749,
+        "price_sources": {
+          "us": "https://store.google.com/us/config/pixel_10a?hl=en-US",
+          "de": "https://store.google.com/de/config/pixel_10a?hl=de"
+        },
+        "spec_sources": [
+          "https://store.google.com/us/product/pixel_10a_specs?hl=en-US"
+        ],
+        "image": "pixel-10a-back.png"
+      },
+      "specs": [
+        {
+          "label": "BATTERY",
+          "iphone": "4,005 mAh",
+          "android": "5,100 mAh"
+        },
+        {
+          "label": "HDR BRIGHT.",
+          "iphone": "1,200 nits",
+          "android": "2,000 nits",
+          "hide": true
+        },
+        {
+          "label": "REAR CAMERAS",
+          "iphone": "1",
+          "android": "2"
+        },
+        {
+          "label": "SCREEN",
+          "iphone": "6.1\"",
+          "android": "6.3\""
+        }
+      ],
+      "usd_diff_percent": 0,
+      "badge": "=",
+      "replaced_android": "OnePlus 15R (no longer sold in the official US/German stores)"
+    }
+  ],
+  "text": {
+    "left_headline": [
+      "DON’T",
+      "BUY THIS"
+    ],
+    "right_headline": [
+      "BUY",
+      "THAT"
+    ],
+    "total": "TOTAL",
+    "cover": {
+      "pair": 1,
+      "part": "PART 1",
+      "line1": "DON’T BUY THIS.",
+      "line2": "BUY THAT.",
+      "receipt": [
+        "SAME PRICE.",
+        "MORE PHONE."
+      ]
+    },
+    "ending": {
+      "background": "dark",
+      "headline": [
+        "Follow for",
+        "part 2!"
+      ],
+      "phones": [
+        {
+          "front": "pixel-10-frost.png",
+          "back": "pixel-10-back.png",
+          "x": 345,
+          "y": 1222,
+          "tilt": -6
+        },
+        {
+          "front": "iphone-16.png",
+          "back": "iphone-16-back.png",
+          "x": 366,
+          "y": 742,
+          "tilt": 22,
+          "backInFront": true
+        },
+        {
+          "front": "galaxy-s26-ultra.png",
+          "back": "galaxy-s26-ultra-back.png",
+          "x": 712,
+          "y": 740,
+          "tilt": -17
+        },
+        {
+          "front": "iphone-18-pro-max.png",
+          "back": "iphone-18-pro-max-back.png",
+          "x": 688,
+          "y": 1184,
+          "tilt": 20
+        }
+      ]
+    }
+  }
+}

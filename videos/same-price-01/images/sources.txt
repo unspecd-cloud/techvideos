@@ -1,0 +1,70 @@
+SAME PRICE #01 - image sources (official manufacturer sites only, downloaded 2026-12-29)
+Untouched downloads: images/originals/   Cutouts: images/*.png (made by cutout.mjs)
+
+APPLE (Apple Store image server)
+iphone-18-pro-max, iphone-18-pro
+  https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-model-unselect-gallery-1-202609?wid=5120&hei=2880&fmt=png-alpha
+  Page: https://www.apple.com/shop/buy-iphone/iphone-18-pro
+iphone-air
+  https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-air-finish-select-skyblue-202509?wid=5120&hei=2880&fmt=png-alpha
+iphone-17
+  https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-mistblue-202509_GEO_US?wid=5120&hei=2880&fmt=png-alpha
+iphone-16
+  https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-1inch-ultramarine?wid=5120&hei=2880&fmt=png-alpha
+iphone-17e
+  https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17e-finish-select-black-202603?wid=5120&hei=2880&fmt=png-alpha
+
+SAMSUNG (Samsung Mobile Press; its direct download links expire, so page + file name)
+galaxy-s26-ultra
+  https://www.samsungmobilepress.com/media-assets/galaxy-s26-ultra   File: 008-galaxy-s26ultra-cobaltviolet-front.jpg
+galaxy-s26-plus
+  https://www.samsungmobilepress.com/media-assets/galaxy-s26-plus    File: 002-galaxy-s26plus-cobaltviolet-front2.jpg
+
+GOOGLE (Google Store)
+pixel-11-pro
+  https://lh3.googleusercontent.com/TJ21WGAnWPrkMHf2m_z8io85olkoh-VffMiqdGM8g3wOZHM2qiQfzPCEP7xO29hn6oMZRwCjVdGFYs8BEBZiVFAyugS9xkzoaB4=s0-rp
+  Page: https://store.google.com/us/config/pixel_11_pro?hl=en-US
+pixel-11
+  https://lh3.googleusercontent.com/8mhmE9H4q6GY7rEkTJaRgXfBoqWQ1basSU39-M7nEqhdexfsOP7XQMgLTJQidiuQuFFtJgW1bSEwk5sMncrR8CtvAFOqJBfxE5ie=s0-rp
+  Page: https://store.google.com/us/config/pixel_11?hl=en-US
+pixel-10
+  https://lh3.googleusercontent.com/SajTDB7341BxIbYl4AL5yYRLBmiujLFN4YUqFwTyIF11viOdDrGWBx1pTewNTcFdst-zmsShaD2G2nTJEt8FR2sVhtUBcSP-MA=s0-rp
+  Page: https://store.google.com/us/config/pixel_10?hl=en-US
+pixel-10a
+  https://lh3.googleusercontent.com/9EjM7hLTMa6gUVkxl44VV_qHqJUBpnt9SLQpbwq9_DErsjofjDkB7phtHMwxm5G-yH0Kh7Sx6L4LauKI8v1WtBskRl5K9DRYPyc=s0-rp
+  Page: https://store.google.com/us/config/pixel_10a?hl=en-US
+
+BACK VIEWS (used on the slides)
+iphone-18-pro-max-back
+  https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-max-finish-select-burgundy-202609?wid=5120&hei=2880&fmt=png-alpha
+iphone-18-pro-back
+  https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-18-pro-finish-select-black-202609?wid=5120&hei=2880&fmt=png-alpha
+iphone-air-back
+  https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-air-finish-unselect-gallery-4-202509?wid=5120&hei=2880&fmt=png-alpha
+iphone-17-back
+  https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-unselect-gallery-3-202509?wid=5120&hei=2880&fmt=png-alpha
+iphone-17e-back
+  https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17e-finish-unselect-gallery-3-202603?wid=5120&hei=2880&fmt=png-alpha
+galaxy-s26-ultra-back
+  https://www.samsungmobilepress.com/media-assets/galaxy-s26-ultra   File: 011-galaxy-s26ultra-cobaltviolet-back.jpg
+galaxy-s26-plus-back
+  https://www.samsungmobilepress.com/media-assets/galaxy-s26-plus    File: 005-galaxy-s26plus-cobaltviolet-back.jpg
+iphone-16-back (composed by cutout-iphone-16.mjs from two official Apple photos; plain strip lower right is mirrored)
+  https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-iphone-16-ultramarine-202509?wid=5120&hei=2880&fmt=png-alpha
+  https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-ultramarine-select-202409_AV2?wid=5120&hei=2880&fmt=png-alpha
+  Not used: originals/iphone-16-back-user.png (600x600, supplied by the user, too small)
+pixel-11-pro-back
+  https://lh3.googleusercontent.com/z9YDvMS3im_9IxTkZrqOpFKbnsR7NwOJ6anTSxUJmuj7MxNPD6D0lZIAXnqGk33QNnI2sEpe1w3kNosJHy8yuZgA85M1BFJXvxA=s0-rp
+  Page: https://store.google.com/us/config/pixel_11_pro?hl=en-US
+pixel-11-back
+  https://lh3.googleusercontent.com/LTfMTGxX6IvZ_UM1lkAEEKzPLnSyT06dxlXDaI6oO5GMYXmH5k-hQZkG-Ih7kQ-X3u1wJSjJijP5AZjVIKWsn-r5fnjmrwwypT0=s0-rp
+  Page: https://store.google.com/us/config/pixel_11?hl=en-US
+pixel-10-back
+  https://lh3.googleusercontent.com/baGonGz3PO4JcOPKC_bb0VSb1bhmyRn9Rh_iMsLtbsZnJfIbY9vqKMhDPaDWE_60D5qN01NheU0sRwUvo-PTGkbYDfgIccz2xio=s0-rp
+  Page: https://store.google.com/us/config/pixel_10?hl=en-US
+pixel-10a-back
+  https://lh3.googleusercontent.com/D5icple_N2oELSuOKPpMRDjjBJoQj2xDRJmt81rMC12JllvYHhuCPlAGcK-44QGu0XFKwbwNTcn4pRiqaFP-qZv3liRQzm7eFGg=s0-rp
+  Page: https://store.google.com/us/config/pixel_10a?hl=en-US
+pixel-10-frost (front view, last slide)
+  https://lh3.googleusercontent.com/TW6W9ZSAlPP5P_h6j1U56fW3T3ImHQC0xTngp1RO9DdprqK7i-xaE1WIQkusmAS7iV9TgOCiSCybO6XHkrYbCho5ZHH9lWpgWso=s0-rp
+  Page: https://store.google.com/us/config/pixel_10?hl=en-US
