@@ -15,8 +15,8 @@ const b64 = f => fs.readFileSync(f).toString('base64');
 const font = (fam, w, f) => `@font-face{font-family:${fam};font-weight:${w};src:url(data:font/woff2;base64,${b64(path.join(root, 'node_modules/@fontsource', f))}) format('woff2')}`;
 const img = n => { const f = path.join(here, 'images', n); if (!fs.existsSync(f)) throw new Error('Missing image: ' + n); return IMG[n]; };
 const IMG = {}; // pre-scaled to 2x display size for a clean downsample
-await Promise.all([...new Set([...D.pairs.flatMap(p => [p.iphone.image, p.android.image]), ...T.ending.phones.flatMap(p => [p.front, p.back])])].map(async n => { const f = path.join(here, 'images', n); if (fs.existsSync(f)) IMG[n] = 'data:image/png;base64,' + (await sharp(f).resize({ height: 1500, withoutEnlargement: true }).png().toBuffer()).toString('base64'); }));
-const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+await Promise.all([...new Set([...D.pairs.flatMap(p => [p.iphone.image, p.android.image]), ...[...T.cover.phones, ...T.ending.phones].flatMap(p => [p.front, p.back])])].map(async n => { const f = path.join(here, 'images', n); if (fs.existsSync(f)) IMG[n] = 'data:image/png;base64,' + (await sharp(f).resize({ height: 1500, withoutEnlargement: true }).png().toBuffer()).toString('base64'); }));
+const esc = s => String(s).replace(/'/g, '’').replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const rng = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return () => { h = Math.imul(h ^ h >>> 15, 2246822507); h = Math.imul(h ^ h >>> 13, 3266489909); return ((h ^= h >>> 16) >>> 0) / 4294967296; }; };
 const usd = n => '$' + n.toLocaleString('en-US', { minimumFractionDigits: 2 }), eur = n => '€' + n.toLocaleString('en-US', { minimumFractionDigits: 2 });
 
@@ -72,19 +72,27 @@ const comparison = (p, no, total) => {
   ${paper(CX - 8 - receiptW, top, receiptW, h, "l" + p.pair, receipt(p, "iphone"), 3)}${paper(CX + 8, top, receiptW, h, "r" + p.pair, receipt(p, "android"), 8)}${phones(top - 38, 602, p.iphone.image, p.android.image)}`;
 };
 
-const cover = () => { const c = T.cover, p = D.pairs.find(x => x.pair === c.pair), w = 470, y = 1270;
-  const line = (y, t) => `<div class="abs anton" style="left:138px;top:${y}px;font-size:138px;white-space:nowrap">${esc(t)}</div>`;
-  return `${line(178, c.line1)}${line(328, c.line2)}<div class="abs anton" style="right:144px;top:356px;font-size:84px;color:${INK}"><span class="val part" style="background:#fff">${esc(c.part)}</span></div>
-  ${paper(CX - w / 2, y, w, 1466 - y, "cover", `<div class="in" style="top:14px;text-align:center;font-size:58px;line-height:76px;font-weight:700"><div>${esc(c.receipt[0])}</div><span class="val">${marker("cover")}<b>${esc(c.receipt[1])}</b></span></div>`, 5)}${phones(y - 38, 738, p.iphone.image, p.android.image)}`; };
+// Tilted pair: back and front of the same phone, overlapping. H = phone height
+const duo = (p, H) => { const W = H * .484, SHIFT = H * .298, at = (n, x) => `<image href="${img(n)}" x="${x}" y="${-H / 2}" width="${W}" height="${H}" preserveAspectRatio="xMidYMid meet"/>`, l = -(W + SHIFT) / 2, back = at(p.back, l), front = at(p.front, l + SHIFT);
+  return `<g transform="translate(${p.x} ${p.y}) rotate(${p.tilt})">${p.backInFront ? front + back : back + front}</g>`; };
+
+// Cover: centred lines with cross and tick, edition + part, two tilted pairs
+const cover = () => { const c = T.cover;
+  // same cross and tick as on the comparison slides, scaled up
+  const mark = ok => { const s = ok ? 64 : 58, k = 1.62; return `<svg viewBox="-5 -5 ${s + 10} ${s + 10}" style="position:static;width:${(s + 10) * k}px;height:${(s + 10) * k}px;flex:none">${icon(ok, 0, 0, s).replace(/<\/?svg[^>]*>/g, '')}</svg>`; };
+  const line = (y, t, extra = '') => `<div class="abs" style="left:140px;width:800px;top:${y}px;height:124px;display:flex;justify-content:center;align-items:center;gap:22px;white-space:nowrap">${t}${extra}</div>`;
+  const big = t => `<span class="anton" style="font-size:121px">${esc(t)}</span>`;
+  return `${line(172, big(c.line1), mark(false))}${line(320, big(c.line2), mark(true))}
+  ${line(484, `<span class="anton" style="font-size:84px;background:#fff;color:${INK};padding:7px 16px 9px">${esc(c.part)}</span>`)}
+  ${line(620, `<span class="anton fit" data-w="790" style="font-size:80px">${esc(c.edition)}</span>`)}
+  <svg width="1080" height="1920">${c.phones.map(p => duo(p, 512)).join('')}</svg>`; };
 
 // Last slide: big headline, tilted front+back phone pairs overlapping below (listed back to front in the JSON)
-const ending = (no, total) => { const e = T.ending, light = e.background === 'light', ink = light ? INK : '#fff', H = 430, W = 208, SHIFT = 128;
-  const duo = p => { const at = (n, x) => `<image href="${img(n)}" x="${x}" y="${-H / 2}" width="${W}" height="${H}" preserveAspectRatio="xMidYMid meet"/>`, l = -(W + SHIFT) / 2, back = at(p.back, l), front = at(p.front, l + SHIFT);
-    return `<g transform="translate(${p.x} ${p.y}) rotate(${p.tilt})">${p.backInFront ? front + back : back + front}</g>`; };
+const ending = (no, total) => { const e = T.ending, light = e.background === 'light', ink = light ? INK : '#fff';
   return `${light ? `<div class="abs" style="inset:0;background:${PAPER}">${tex(11)}</div>` : ''}
   <div class="abs" style="right:140px;top:150px;font-size:26px;font-weight:600;color:${ink}">${no}/${total}</div>
   ${e.headline.map((t, i) => `<div class="abs anton" style="left:140px;top:${166 + i * 164}px;font-size:150px;white-space:nowrap;color:${ink}">${esc(t)}</div>`).join('')}
-  <svg width="1080" height="1920">${e.phones.map(duo).join('')}</svg>`; };
+  <svg width="1080" height="1920">${e.phones.map(p => duo(p, 430)).join('')}</svg>`; };
 
 const total = D.pairs.length + 2;
 const slides = [cover, ...D.pairs.map((p, i) => () => comparison(p, i + 2, total)), () => ending(total, total)];
@@ -96,8 +104,8 @@ await Promise.all(list.map(async n => {
   await page.setContent(`<!doctype html><style>${css}</style><body>${defs}${slides[n - 1]()}</body>`, { waitUntil: 'load' });
   await page.evaluate(async () => { await document.fonts.ready; for (const e of document.querySelectorAll('.fit')) e.style.fontSize = parseFloat(getComputedStyle(e).fontSize) * e.dataset.w / e.getBoundingClientRect().width + 'px'; });
   const p = D.pairs[n - 2], text = (await page.evaluate(() => document.body.innerText)).replace(/\s+/g, ' ');
-  const expect = p ? [p.iphone, p.android].flatMap(d => [d.model, usd(d.usd), eur(d.eur)]).concat(p.specs.filter(s => !s.hide).flatMap(s => [s.label, s.iphone, s.android])) : n === total ? T.ending.headline : [];
-  const missing = expect.filter(e => !text.includes(String(e)));
+  const expect = p ? [p.iphone, p.android].flatMap(d => [d.model, usd(d.usd), eur(d.eur)]).concat(p.specs.filter(s => !s.hide).flatMap(s => [s.label, s.iphone, s.android])) : n === total ? T.ending.headline : [T.cover.line1, T.cover.line2, T.cover.edition, T.cover.part];
+  const missing = expect.filter(e => !text.includes(String(e).replace(/'/g, '’')));
   const bad = await page.evaluate(() => [...document.querySelectorAll('.in,.abs')].flatMap(box => { const paper = box.closest('.paper')?.getBoundingClientRect(), b = paper ? { l: paper.left + 20, r: paper.right - 20, t: paper.top, b: paper.bottom - 12 } : { l: 138, r: 942, t: 148, b: 1472 }; return [...box.querySelectorAll('b,span,div'), box].filter(e => !e.children.length).filter(e => { const g = document.createRange(); g.selectNodeContents(e); const q = g.getBoundingClientRect(); return q.width && (q.left < b.l || q.right > b.r || q.top < b.t - 30 || q.bottom > b.b + 30); }).map(e => e.textContent); }));
   console.log(`slide ${n}: ${expect.length} values checked, missing: ${missing.join(' | ') || 'none'}, out of bounds: ${bad.join(' | ') || 'none'}`);
   const f = path.join(out, `${String(n).padStart(2, '0')}.png`); await page.screenshot({ path: f }); console.log(f);

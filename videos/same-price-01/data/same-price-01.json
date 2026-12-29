@@ -366,13 +366,25 @@
     ],
     "total": "TOTAL",
     "cover": {
-      "pair": 1,
+      "line1": "Don't buy this",
+      "line2": "Buy that",
+      "edition": "iPhone to Android Edition",
       "part": "PART 1",
-      "line1": "DON’T BUY THIS.",
-      "line2": "BUY THAT.",
-      "receipt": [
-        "SAME PRICE.",
-        "MORE PHONE."
+      "phones": [
+        {
+          "front": "iphone-18-pro-max.png",
+          "back": "iphone-18-pro-max-back.png",
+          "x": 394,
+          "y": 1138,
+          "tilt": 17
+        },
+        {
+          "front": "galaxy-s26-ultra.png",
+          "back": "galaxy-s26-ultra-back.png",
+          "x": 692,
+          "y": 1128,
+          "tilt": -14
+        }
       ]
     },
     "ending": {
