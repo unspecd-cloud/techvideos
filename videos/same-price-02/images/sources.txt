@@ -1,0 +1,10 @@
+Official manufacturer photos, background removed with cutout.mjs.
+galaxy-z-fold8-back: Samsung Mobile Press, 001-galaxy-zfold8-lavender-back.jpg
+galaxy-z-flip8-back: Samsung Mobile Press, 007-galaxy-zflip8-pink-open-back.jpg
+galaxy-s26-back: Samsung Mobile Press, 014-galaxy-s26-skyblue-back.jpg
+iphone-duo-back: https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-duo-witb-star-white-202609
+iphone-17-pair: https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-17-finish-select-lavender-202509_GEO_US
+razr-2026-back: https://p4-ofp.static.pub/fes/cms/2026/04/29/y66pcwnt7r1dr7aq22uc6tum475m8y493821.png (motorola.com, razr 2026 product page)
+razr-plus-2026-back: https://p4-ofp.static.pub/fes/cms/2026/04/26/7989y53xmbksy8db7auibl1at7e55g193912.png (motorola.com, razr+ 2026 product page)
+razr-plus-2026-pair: https://p1-ofp.static.pub/fes/cms/2026/05/11/b571tw1wfqnf2c5fie8b2tband4802452781.png (same page)
+All other images: copied from ../same-price-01, see its images/sources.txt.

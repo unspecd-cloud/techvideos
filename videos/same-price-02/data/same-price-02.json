@@ -1,0 +1,335 @@
+{
+  "series": "SAME PRICE #02",
+  "date_checked": "2026-12-29",
+  "notes": [
+    "usd is the unlocked regular price before US sales tax. eur is the German price."
+  ],
+  "pairs": [
+    {
+      "pair": 1,
+      "android": {
+        "model": "Galaxy S26+",
+        "usd": 1199.99,
+        "eur": 1349,
+        "image": "galaxy-s26-plus-back.png",
+        "sources": [
+          "https://www.samsung.com/us/smartphones/galaxy-s26-plus/buy/galaxy-s26-plus-256gb-unlocked-sku-sm-s947ulbaxaa/",
+          "https://www.samsung.com/de/smartphones/galaxy-s26/buy/",
+          "https://www.samsung.com/de/smartphones/galaxy-s26/specs/",
+          "https://www.samsung.com/us/smartphones/galaxy-s26/"
+        ]
+      },
+      "iphone": {
+        "model": "iPhone 18 Pro Max",
+        "usd": 1299,
+        "eur": 1599,
+        "image": "iphone-18-pro-max-back.png",
+        "sources": [
+          "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+          "https://www.apple.com/de/shop/buy-iphone/iphone-18-pro",
+          "https://www.apple.com/iphone-18-pro/specs/"
+        ]
+      },
+      "specs": [
+        {
+          "label": "VIDEO PLAYBACK",
+          "android": "31 hrs",
+          "iphone": "45 hrs"
+        },
+        {
+          "label": "TELEPHOTO",
+          "android": "10 MP",
+          "iphone": "48 MP"
+        },
+        {
+          "label": "ULTRA WIDE",
+          "android": "12 MP",
+          "iphone": "48 MP"
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "android": {
+        "model": "Galaxy Z Flip8",
+        "usd": 1199.99,
+        "eur": 1299,
+        "image": "galaxy-z-flip8-back.png",
+        "sources": [
+          "https://www.samsung.com/",
+          "https://news.samsung.com/"
+        ]
+      },
+      "iphone": {
+        "model": "iPhone 18 Pro",
+        "usd": 1199,
+        "eur": 1449,
+        "image": "iphone-18-pro-back.png",
+        "sources": [
+          "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+          "https://www.apple.com/de/shop/buy-iphone/iphone-18-pro",
+          "https://www.apple.com/iphone-18-pro/specs/"
+        ]
+      },
+      "specs": [
+        {
+          "label": "REAR CAMERAS",
+          "android": "2",
+          "iphone": "3"
+        },
+        {
+          "label": "SELFIE CAMERA",
+          "android": "10 MP",
+          "iphone": "18 MP"
+        },
+        {
+          "label": "WIRELESS CHARGE",
+          "android": "15 W",
+          "iphone": "25 W"
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "android": {
+        "model": "Galaxy Z Fold8",
+        "usd": 1899.99,
+        "eur": 1999,
+        "image": "galaxy-z-fold8-back.png",
+        "sources": [
+          "https://www.samsung.com/",
+          "https://news.samsung.com/"
+        ]
+      },
+      "iphone": {
+        "model": "iPhone Duo",
+        "usd": 1999,
+        "eur": 2299,
+        "image": "iphone-duo-back.png",
+        "sources": [
+          "https://www.apple.com/iphone-duo/specs/",
+          "https://www.apple.com/shop/buy-iphone/iphone-duo",
+          "https://www.apple.com/de/shop/buy-iphone/iphone-duo"
+        ]
+      },
+      "specs": [
+        {
+          "label": "VIDEO PLAYBACK",
+          "android": "26 hrs",
+          "iphone": "31 hrs"
+        },
+        {
+          "label": "WATER RATING",
+          "android": "IP48",
+          "iphone": "IP68"
+        },
+        {
+          "label": "WIRELESS CHARGE",
+          "android": "20 W",
+          "iphone": "25 W"
+        }
+      ],
+      "phone_height": 536,
+      "note": "iPhone Duo: 31 hrs on the inner display, 44 hrs on the outer one. Apple has no straight open back photo, so both are shown closed. 536 px is the native height of the Apple photo."
+    },
+    {
+      "pair": 4,
+      "android": {
+        "model": "Galaxy S26",
+        "note": "Regular price; on sale for $849.99 on the check date. 12 MP selfie camera only confirmed by Phone Scoop.",
+        "usd": 999.99,
+        "eur": 1099,
+        "image": "galaxy-s26-back.png",
+        "sources": [
+          "https://www.samsung.com/",
+          "https://www.phonescoop.com/"
+        ]
+      },
+      "iphone": {
+        "model": "iPhone 17",
+        "usd": 929,
+        "eur": 1099,
+        "image": "iphone-17-back.png",
+        "sources": [
+          "https://www.apple.com/shop/buy-iphone/iphone-17",
+          "https://www.apple.com/de/shop/buy-iphone/iphone-17",
+          "https://www.apple.com/iphone-17/specs/",
+          "https://regulatoryinfo.apple.com/cwt/api/ext/file?fileId=energyLabels/A3520_V1/A3520/A3520_Product_Information_Sheet_DE_German.pdf"
+        ]
+      },
+      "specs": [
+        {
+          "label": "ULTRA WIDE",
+          "android": "12 MP",
+          "iphone": "48 MP"
+        },
+        {
+          "label": "SELFIE CAMERA",
+          "android": "12 MP",
+          "iphone": "18 MP"
+        },
+        {
+          "label": "BRIGHTNESS",
+          "android": "2,600 nits",
+          "iphone": "3,000 nits"
+        }
+      ]
+    },
+    {
+      "pair": 5,
+      "android": {
+        "model": "Razr+ 2026",
+        "eu_name": "EU: Razr 70 Plus",
+        "usd": 1099.99,
+        "eur": 1149,
+        "image": "razr-plus-2026-back.png",
+        "sources": [
+          "https://www.motorola.com/"
+        ]
+      },
+      "iphone": {
+        "model": "iPhone Air",
+        "usd": 1099,
+        "eur": 1299,
+        "image": "iphone-air-back.png",
+        "sources": [
+          "https://www.apple.com/shop/buy-iphone/iphone-air",
+          "https://www.apple.com/de/shop/buy-iphone/iphone-air",
+          "https://www.apple.com/iphone-air/specs/",
+          "https://regulatoryinfo.apple.com/cwt/api/ext/file?fileId=energyLabels/A3517_V1/A3517/A3517_Product_Information_Sheet_DE_German.pdf"
+        ]
+      },
+      "specs": [
+        {
+          "label": "WATER DEPTH",
+          "android": "1.5 m",
+          "iphone": "6 m"
+        },
+        {
+          "label": "WIRELESS CHARGE",
+          "android": "15 W",
+          "iphone": "20 W"
+        },
+        {
+          "label": "WEIGHT",
+          "android": "189 g",
+          "iphone": "165 g"
+        }
+      ]
+    },
+    {
+      "pair": 6,
+      "android": {
+        "model": "Razr 2026",
+        "eu_name": "EU: Razr 70",
+        "note": "EUR 869 only confirmed by press (techkrams). 413 ppi calculated from 1080x2640 at 6.9\".",
+        "usd": 799.99,
+        "eur": 869,
+        "image": "razr-2026-back.png",
+        "sources": [
+          "https://www.motorola.com/",
+          "https://techkrams.de/"
+        ]
+      },
+      "iphone": {
+        "model": "iPhone 16",
+        "usd": 829,
+        "eur": 999,
+        "image": "iphone-16-back.png",
+        "sources": [
+          "https://www.apple.com/shop/buy-iphone/iphone-16",
+          "https://www.apple.com/de/shop/buy-iphone/iphone-16",
+          "https://support.apple.com/en-us/121029",
+          "https://regulatoryinfo.apple.com/cwt/api/ext/file?fileId=energyLabels/A3287_V1/A3287/A3287_Product_Information_Sheet_DE_German.pdf"
+        ]
+      },
+      "specs": [
+        {
+          "label": "WIRELESS CHARGE",
+          "android": "15 W",
+          "iphone": "25 W"
+        },
+        {
+          "label": "WATER RATING",
+          "android": "IP48",
+          "iphone": "IP68"
+        },
+        {
+          "label": "SHARPNESS",
+          "android": "413 ppi",
+          "iphone": "460 ppi"
+        }
+      ]
+    }
+  ],
+  "text": {
+    "left_headline": [
+      "DON’T",
+      "BUY THIS"
+    ],
+    "right_headline": [
+      "BUY",
+      "THAT"
+    ],
+    "cover": {
+      "line1": "Don't buy this",
+      "line2": "Buy that",
+      "edition": "Android to iPhone Edition",
+      "part": "PART 2",
+      "phones": [
+        {
+          "front": "galaxy-s26-plus.png",
+          "back": "galaxy-s26-plus-back.png",
+          "x": 394,
+          "y": 1138,
+          "tilt": 17
+        },
+        {
+          "front": "iphone-18-pro-max.png",
+          "back": "iphone-18-pro-max-back.png",
+          "x": 692,
+          "y": 1128,
+          "tilt": -14
+        }
+      ]
+    },
+    "ending": {
+      "background": "dark",
+      "headline": [
+        "Follow for",
+        "part 3!"
+      ],
+      "phones": [
+        {
+          "front": "iphone-18-pro-max.png",
+          "back": "iphone-18-pro-max-back.png",
+          "x": 366,
+          "y": 742,
+          "tilt": 22,
+          "backInFront": true
+        },
+        {
+          "front": "galaxy-s26-plus.png",
+          "back": "galaxy-s26-plus-back.png",
+          "x": 712,
+          "y": 740,
+          "tilt": -17
+        },
+        {
+          "pair": "razr-plus-2026-pair.png",
+          "x": 712,
+          "y": 1190,
+          "tilt": 24,
+          "h": 500
+        },
+        {
+          "pair": "iphone-17-pair.png",
+          "x": 345,
+          "y": 1190,
+          "tilt": -8,
+          "h": 500
+        }
+      ]
+    }
+  }
+}
