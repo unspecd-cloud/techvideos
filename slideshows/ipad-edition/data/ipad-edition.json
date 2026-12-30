@@ -1,0 +1,243 @@
+{
+  "date_checked": "2026-12-30",
+  "status": "waiting for approval",
+  "notes": [
+    "All models Wi-Fi. usd = apple.com regular price before US sales tax, eur = apple.com/de regular price incl. VAT. No sale prices.",
+    "BRIGHTNESS is SDR max on both sides. The iPad Pro also reaches 1600 nits peak, but only with HDR content.",
+    "Apple does not state a refresh rate for the iPad Air or the RAM of the iPad (A16), so neither is used."
+  ],
+  "pairs": [
+    {
+      "pair": 1,
+      "left": {
+        "model": "iPad (A16) 512GB",
+        "apple_name": "iPad Wi-Fi 512GB",
+        "storage": "512GB",
+        "usd": 749,
+        "eur": 879,
+        "sources": {
+          "usd": "https://www.apple.com/shop/buy-ipad/ipad",
+          "eur": "https://www.apple.com/de/shop/buy-ipad/ipad",
+          "specs": "https://www.apple.com/ipad-11/specs/",
+          "compare": "https://www.apple.com/ipad/compare/"
+        }
+      },
+      "right": {
+        "model": "iPad Air 11\" 128GB",
+        "apple_name": "11-inch iPad Air Wi-Fi 128GB",
+        "storage": "128GB",
+        "usd": 749,
+        "eur": 799,
+        "sources": {
+          "usd": "https://www.apple.com/shop/buy-ipad/ipad-air",
+          "eur": "https://www.apple.com/de/shop/buy-ipad/ipad-air",
+          "specs": "https://www.apple.com/ipad-air/specs/",
+          "compare": "https://www.apple.com/ipad/compare/"
+        }
+      },
+      "specs": [
+        {
+          "label": "CHIP",
+          "left": "A16",
+          "right": "M4",
+          "apple_wording": {
+            "left": "A16 chip",
+            "right": "Apple M4 chip"
+          }
+        },
+        {
+          "label": "APPLE INTELLIGENCE",
+          "left": "No",
+          "right": "Yes",
+          "apple_wording": {
+            "left": "not listed for this model on the compare page",
+            "right": "Apple Intelligence"
+          }
+        },
+        {
+          "label": "USB-C SPEED",
+          "left": "480 Mb/s",
+          "right": "10 Gb/s",
+          "apple_wording": {
+            "left": "USB 2.0 (up to 480Mb/s)",
+            "right": "USB 3 (up to 10Gb/s)"
+          }
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "left": {
+        "model": "iPad Air 11\" 1TB",
+        "apple_name": "11-inch iPad Air Wi-Fi 1TB",
+        "storage": "1TB",
+        "usd": 1349,
+        "eur": 1559,
+        "sources": {
+          "usd": "https://www.apple.com/shop/buy-ipad/ipad-air",
+          "eur": "https://www.apple.com/de/shop/buy-ipad/ipad-air",
+          "specs": "https://www.apple.com/ipad-air/specs/",
+          "compare": "https://www.apple.com/ipad/compare/"
+        }
+      },
+      "right": {
+        "model": "iPad Pro 11\" 256GB",
+        "apple_name": "11-inch iPad Pro Wi-Fi 256GB with standard glass",
+        "storage": "256GB",
+        "usd": 1199,
+        "eur": 1299,
+        "sources": {
+          "usd": "https://www.apple.com/shop/buy-ipad/ipad-pro",
+          "eur": "https://www.apple.com/de/shop/buy-ipad/ipad-pro",
+          "specs": "https://www.apple.com/ipad-pro/specs/",
+          "compare": "https://www.apple.com/ipad/compare/"
+        }
+      },
+      "specs": [
+        {
+          "label": "DISPLAY",
+          "left": "IPS",
+          "right": "OLED",
+          "apple_wording": {
+            "left": "LED backlit Multi-Touch display with IPS technology",
+            "right": "Tandem OLED"
+          }
+        },
+        {
+          "label": "BRIGHTNESS",
+          "left": "500 nits",
+          "right": "1,000 nits",
+          "apple_wording": {
+            "left": "500 nits brightness",
+            "right": "SDR brightness: 1000 nits max"
+          }
+        },
+        {
+          "label": "USB-C SPEED",
+          "left": "10 Gb/s",
+          "right": "40 Gb/s",
+          "apple_wording": {
+            "left": "USB 3 (up to 10Gb/s)",
+            "right": "USB 4 (up to 40Gb/s)"
+          }
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "left": {
+        "model": "iPad Air 11\" 128GB",
+        "apple_name": "11-inch iPad Air Wi-Fi 128GB",
+        "storage": "128GB",
+        "usd": 749,
+        "eur": 799,
+        "sources": {
+          "usd": "https://www.apple.com/shop/buy-ipad/ipad-air",
+          "eur": "https://www.apple.com/de/shop/buy-ipad/ipad-air",
+          "specs": "https://www.apple.com/ipad-air/specs/",
+          "compare": "https://www.apple.com/ipad/compare/"
+        }
+      },
+      "right": {
+        "model": "iPad mini 128GB",
+        "apple_name": "iPad mini Wi-Fi 128GB with standard glass",
+        "storage": "128GB",
+        "usd": 699,
+        "eur": 749,
+        "sources": {
+          "usd": "https://www.apple.com/shop/buy-ipad/ipad-mini",
+          "eur": "https://www.apple.com/de/shop/buy-ipad/ipad-mini",
+          "specs": "https://www.apple.com/ipad-mini/specs/",
+          "compare": "https://www.apple.com/ipad/compare/"
+        }
+      },
+      "specs": [
+        {
+          "label": "DISPLAY",
+          "left": "IPS",
+          "right": "OLED",
+          "apple_wording": {
+            "left": "LED backlit Multi-Touch display with IPS technology",
+            "right": "OLED"
+          }
+        },
+        {
+          "label": "SHARPNESS",
+          "left": "264 ppi",
+          "right": "326 ppi",
+          "apple_wording": {
+            "left": "2360-by-1640-pixel resolution at 264 ppi",
+            "right": "2316-by-1512 resolution at 326 ppi"
+          }
+        },
+        {
+          "label": "WEIGHT",
+          "left": "464 g",
+          "right": "255 g",
+          "apple_wording": {
+            "left": "1.02 pounds (464 grams)",
+            "right": "0.56 pound (255 grams)"
+          }
+        }
+      ]
+    },
+    {
+      "pair": 4,
+      "left": {
+        "model": "iPad Air 13\" 1TB",
+        "apple_name": "13-inch iPad Air Wi-Fi 1TB",
+        "storage": "1TB",
+        "usd": 1549,
+        "eur": 1759,
+        "sources": {
+          "usd": "https://www.apple.com/shop/buy-ipad/ipad-air",
+          "eur": "https://www.apple.com/de/shop/buy-ipad/ipad-air",
+          "specs": "https://www.apple.com/ipad-air/specs/",
+          "compare": "https://www.apple.com/ipad/compare/"
+        }
+      },
+      "right": {
+        "model": "iPad Pro 13\" 256GB",
+        "apple_name": "13-inch iPad Pro Wi-Fi 256GB with standard glass",
+        "storage": "256GB",
+        "usd": 1499,
+        "eur": 1649,
+        "sources": {
+          "usd": "https://www.apple.com/shop/buy-ipad/ipad-pro",
+          "eur": "https://www.apple.com/de/shop/buy-ipad/ipad-pro",
+          "specs": "https://www.apple.com/ipad-pro/specs/",
+          "compare": "https://www.apple.com/ipad/compare/"
+        }
+      },
+      "specs": [
+        {
+          "label": "PROMOTION",
+          "left": "No",
+          "right": "Yes",
+          "apple_wording": {
+            "left": "not listed for this model on the compare page",
+            "right": "ProMotion technology"
+          }
+        },
+        {
+          "label": "FACE ID",
+          "left": "No",
+          "right": "Yes",
+          "apple_wording": {
+            "left": "Touch ID",
+            "right": "Face ID"
+          }
+        },
+        {
+          "label": "BRIGHTNESS",
+          "left": "600 nits",
+          "right": "1,000 nits",
+          "apple_wording": {
+            "left": "600 nits brightness",
+            "right": "SDR brightness: 1000 nits max"
+          }
+        }
+      ]
+    }
+  ]
+}
