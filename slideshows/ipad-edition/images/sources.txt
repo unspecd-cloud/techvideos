@@ -1,0 +1,16 @@
+Official Apple product images from Apple's own online store image server (apple.com/shop/buy-ipad), checked 2026-12-30.
+Background removed with cutout.mjs, nothing else changed.
+The image names with 202405 are the ones Apple itself serves for the current iPad Air (M4) and iPad Pro (M5).
+
+a16-back: https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-finish-select-202503-blue-wifi_AV1?wid=5120&fmt=png-alpha
+air11-purple-back: https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-air-finish-select-gallery-202405-11inch-purple-wifi_AV1?wid=5120&fmt=png-alpha
+air11-starlight-back: https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-air-finish-select-gallery-202405-11inch-starlight-wifi_AV1?wid=5120&fmt=png-alpha
+air11-blue-back: https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-air-finish-select-gallery-202405-11inch-blue-wifi_AV1?wid=5120&fmt=png-alpha
+air13-purple-back: https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-air-finish-select-gallery-202405-13inch-purple-wifi_AV1?wid=5120&fmt=png-alpha
+pro11-back: https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-pro-finish-select-202405-11inch-spaceblack-glossy-wifi_AV1?wid=5120&fmt=png-alpha
+pro13-back: https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-pro-finish-select-202405-13inch-silver-glossy-wifi_AV1?wid=5120&fmt=png-alpha
+mini-back: https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-mini-finish-select-202610-starlight-wifi_AV1?wid=5120&fmt=png-alpha
+air11-pair (also air11-front): https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-air-select-11in-wifi-purple-202405?wid=2000&fmt=png-alpha
+pro11-pair: https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-pro-11-select-wifi-spaceblack-202405?wid=2000&fmt=png-alpha
+pro13-pair: https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-pro-13-select-wifi-silver-202405?wid=2000&fmt=png-alpha
+mini-pair: https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-mini-finish-select-wifi-starlight-202610?wid=2000&fmt=png-alpha

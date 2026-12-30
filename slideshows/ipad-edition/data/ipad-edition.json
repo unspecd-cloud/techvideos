@@ -1,6 +1,7 @@
 {
+  "series": "Don't buy this. Buy that. Part 3 (iPad Edition)",
   "date_checked": "2026-12-30",
-  "status": "waiting for approval",
+  "status": "approved",
   "notes": [
     "All models Wi-Fi. usd = apple.com regular price before US sales tax, eur = apple.com/de regular price incl. VAT. No sale prices.",
     "BRIGHTNESS is SDR max on both sides. The iPad Pro also reaches 1600 nits peak, but only with HDR content.",
@@ -20,7 +21,8 @@
           "eur": "https://www.apple.com/de/shop/buy-ipad/ipad",
           "specs": "https://www.apple.com/ipad-11/specs/",
           "compare": "https://www.apple.com/ipad/compare/"
-        }
+        },
+        "image": "a16-back.png"
       },
       "right": {
         "model": "iPad Air 11\" 128GB",
@@ -33,7 +35,8 @@
           "eur": "https://www.apple.com/de/shop/buy-ipad/ipad-air",
           "specs": "https://www.apple.com/ipad-air/specs/",
           "compare": "https://www.apple.com/ipad/compare/"
-        }
+        },
+        "image": "air11-purple-back.png"
       },
       "specs": [
         {
@@ -78,7 +81,8 @@
           "eur": "https://www.apple.com/de/shop/buy-ipad/ipad-air",
           "specs": "https://www.apple.com/ipad-air/specs/",
           "compare": "https://www.apple.com/ipad/compare/"
-        }
+        },
+        "image": "air11-starlight-back.png"
       },
       "right": {
         "model": "iPad Pro 11\" 256GB",
@@ -91,7 +95,8 @@
           "eur": "https://www.apple.com/de/shop/buy-ipad/ipad-pro",
           "specs": "https://www.apple.com/ipad-pro/specs/",
           "compare": "https://www.apple.com/ipad/compare/"
-        }
+        },
+        "image": "pro11-back.png"
       },
       "specs": [
         {
@@ -126,30 +131,32 @@
     {
       "pair": 3,
       "left": {
-        "model": "iPad Air 11\" 128GB",
-        "apple_name": "11-inch iPad Air Wi-Fi 128GB",
-        "storage": "128GB",
-        "usd": 749,
-        "eur": 799,
+        "model": "iPad Air 11\" 256GB",
+        "apple_name": "11-inch iPad Air Wi-Fi 256GB",
+        "storage": "256GB",
+        "usd": 849,
+        "eur": 929,
         "sources": {
           "usd": "https://www.apple.com/shop/buy-ipad/ipad-air",
           "eur": "https://www.apple.com/de/shop/buy-ipad/ipad-air",
           "specs": "https://www.apple.com/ipad-air/specs/",
           "compare": "https://www.apple.com/ipad/compare/"
-        }
+        },
+        "image": "air11-blue-back.png"
       },
       "right": {
-        "model": "iPad mini 128GB",
-        "apple_name": "iPad mini Wi-Fi 128GB with standard glass",
-        "storage": "128GB",
-        "usd": 699,
-        "eur": 749,
+        "model": "iPad mini 256GB",
+        "apple_name": "iPad mini Wi-Fi 256GB with standard glass",
+        "storage": "256GB",
+        "usd": 799,
+        "eur": 879,
         "sources": {
           "usd": "https://www.apple.com/shop/buy-ipad/ipad-mini",
           "eur": "https://www.apple.com/de/shop/buy-ipad/ipad-mini",
           "specs": "https://www.apple.com/ipad-mini/specs/",
           "compare": "https://www.apple.com/ipad/compare/"
-        }
+        },
+        "image": "mini-back.png"
       },
       "specs": [
         {
@@ -194,7 +201,8 @@
           "eur": "https://www.apple.com/de/shop/buy-ipad/ipad-air",
           "specs": "https://www.apple.com/ipad-air/specs/",
           "compare": "https://www.apple.com/ipad/compare/"
-        }
+        },
+        "image": "air13-purple-back.png"
       },
       "right": {
         "model": "iPad Pro 13\" 256GB",
@@ -207,7 +215,8 @@
           "eur": "https://www.apple.com/de/shop/buy-ipad/ipad-pro",
           "specs": "https://www.apple.com/ipad-pro/specs/",
           "compare": "https://www.apple.com/ipad/compare/"
-        }
+        },
+        "image": "pro13-back.png"
       },
       "specs": [
         {
@@ -239,5 +248,76 @@
         }
       ]
     }
-  ]
+  ],
+  "layout": {
+    "ipad_height": 500
+  },
+  "text": {
+    "left_headline": [
+      "DON’T",
+      "BUY THIS"
+    ],
+    "right_headline": [
+      "BUY",
+      "THAT"
+    ],
+    "cover": {
+      "line1": "Don't buy this",
+      "line2": "Buy that",
+      "edition": "iPad Edition",
+      "part": "PART 3",
+      "ipads": [
+        {
+          "image": "a16-back.png",
+          "x": 367,
+          "y": 1064,
+          "tilt": -14,
+          "h": 486
+        },
+        {
+          "image": "air11-front.png",
+          "x": 713,
+          "y": 1064,
+          "tilt": 14,
+          "h": 486
+        }
+      ]
+    },
+    "ending": {
+      "headline": [
+        "Follow for",
+        "part 4!"
+      ],
+      "ipads": [
+        {
+          "image": "air11-pair.png",
+          "x": 346,
+          "y": 746,
+          "tilt": -13,
+          "h": 400
+        },
+        {
+          "image": "pro13-pair.png",
+          "x": 722,
+          "y": 740,
+          "tilt": 11,
+          "h": 400
+        },
+        {
+          "image": "pro11-pair.png",
+          "x": 716,
+          "y": 1130,
+          "tilt": -10,
+          "h": 390
+        },
+        {
+          "image": "mini-pair.png",
+          "x": 358,
+          "y": 1132,
+          "tilt": 9,
+          "h": 390
+        }
+      ]
+    }
+  }
 }
