@@ -1,4 +1,4 @@
-// Renders still PNGs (1080x1920) from data/ipad-edition.json.
+// Renders still PNGs (1080x1920) from data/same-price-03.json.
 // All slides: node render.mjs      Some: node render.mjs 1 2
 import { chromium } from 'playwright-core';
 import sharp from 'sharp';
@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const here = path.dirname(fileURLToPath(import.meta.url)), root = here;
-const D = JSON.parse(fs.readFileSync(path.join(root, 'data/ipad-edition.json'), 'utf8'));
+const D = JSON.parse(fs.readFileSync(path.join(root, 'data/same-price-03.json'), 'utf8'));
 const T = D.text;
 const LIME = '#C6FF00', RED = '#FF3B30', PAPER = '#F4F2EC', BG = '#0B0B0B', INK = '#141412';
 const CX = 540;                  // grid: content x 140..940, y 320..1600
